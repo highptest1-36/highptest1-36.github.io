@@ -57,7 +57,7 @@ export const profile = {
 
   bio: [
     "I am an undergraduate researcher in **Artificial Intelligence at FPT University, Ho Chi Minh City**. My work focuses on **efficient, real-world AI for autonomous systems** — small-object detection from UAV imagery, vision-based control for self-driving vehicles, and explainable models for predictive maintenance — with an emphasis on models that run in real time on embedded hardware such as NVIDIA Jetson.",
-    "Under the guidance of **Dr. Phu-Nguyen Le**, I have co-authored **11 peer-reviewed papers** since 2025, including **two Q1 journal articles** (IEEE Access; Journal of King Saud University – Computer and Information Sciences), a journal article in Computers, Materials & Continua, and papers at Springer- and EAI-published international conferences.",
+    "Under the guidance of **Dr. Phu-Nguyen Le**, I have co-authored **11 peer-reviewed papers** since 2025, including **two Q1 journal articles** (IEEE Access; Journal of King Saud University – Computer and Information Sciences) and a journal article in Computers, Materials & Continua.",
     "Beyond research, I build and compete: I have placed in national autonomous-car and AI competitions and hackathons, and I co-founded **MiaCortex**, a Socratic AI tutor that teaches Vietnamese students to think through code rather than copy answers.",
     "My path has not been a straight line — I paused university for a year to work as a content creator before returning with a much clearer sense of purpose. That story has been featured by VietNamNet, Tiền Phong, VOV2, Một Thế Giới, Ngày Nay and Ybox.",
   ],
