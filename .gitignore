@@ -34,3 +34,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# raw source material (kept locally, not published)
+/repo_achievement/
+/image/
+/video/
+/cv/private/

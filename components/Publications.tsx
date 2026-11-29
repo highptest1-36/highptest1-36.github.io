@@ -1,172 +1,130 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { useInView } from "framer-motion";
-import { useRef } from "react";
-import { HiDocumentText, HiExternalLink } from "react-icons/hi";
-import { FaBook, FaUniversity } from "react-icons/fa";
+import { useMemo, useState } from "react";
+import { publications, ownerAliases, scholarUrl } from "@/data/publications";
+import type { Publication } from "@/data/types";
+import { Chip, Section } from "./ui";
 
-const Publications = () => {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: "-100px" });
+const FILTERS = [
+  { key: "all", label: "All" },
+  { key: "journal", label: "Journals" },
+  { key: "conference", label: "Conferences" },
+] as const;
 
-  const publications = [
-    {
-      title: "Real-Time Lane-Keeping Control Using Sliding Mode and Hough Transform in a Simulation-Based Environment",
-      conference: "EIDT 2025",
-      publisher: "Springer LNEE",
-      location: "University of Macau, Macau",
-      date: "July 2025 – September 2025",
-      description: "Focus: Real-time autonomous lane-keeping using control theory and computer vision in simulated environments.",
-      tags: ["Control Theory", "Computer Vision", "Autonomous Systems"],
-      link: "#",
-      icon: FaUniversity,
-    },
-    {
-      title: "Small Object Detection in UAV Imagery: Integrating BiFPN, C3Ghost, CBAM, and MPDIoU",
-      conference: "RTIS 2025",
-      publisher: "Springer LNNS",
-      location: "University of Macau, Macau",
-      date: "August 2025 – October 2025",
-      description: "Focus: UAV-based small-object detection and embedded vision optimization. Indexed in SCOPUS, EI Compendex, and Web of Science.",
-      tags: ["UAV", "Object Detection", "Deep Learning"],
-      link: "#",
-      icon: FaUniversity,
-    },
-  ];
+function Authors({ authors }: { authors: string[] }) {
+  if (authors.length === 0)
+    return (
+      <span>
+        <strong className="font-semibold text-ink underline decoration-accent/40 underline-offset-2">{ownerAliases[0]}</strong>
+        <span className="text-ink-3"> and co-authors (full author list in the proceedings)</span>
+      </span>
+    );
+  return (
+    <>
+      {authors.map((a, i) => {
+        const mine = ownerAliases.includes(a.replace(/[*†]/g, "").trim());
+        return (
+          <span key={i}>
+            {mine ? <strong className="font-semibold text-ink underline decoration-accent/40 underline-offset-2">{a}</strong> : a}
+            {i < authors.length - 1 ? ", " : ""}
+          </span>
+        );
+      })}
+    </>
+  );
+}
 
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.2,
-      },
-    },
-  };
+function PubItem({ p, n }: { p: Publication; n: number }) {
+  return (
+    <li className="grid gap-3 border-b border-line py-5 last:border-0 sm:grid-cols-[132px_1fr]">
+      <div className="flex flex-row flex-wrap items-start gap-1.5 sm:flex-col">
+        <span
+          className={`inline-block w-full max-w-[132px] rounded-md px-2 py-1 text-center text-[11px] font-bold leading-tight text-white ${
+            p.type === "journal" ? "bg-accent dark:text-slate-900" : "bg-slate-600 dark:bg-slate-400 dark:text-slate-900"
+          }`}
+        >
+          {p.venueShort}
+        </span>
+        <div className="flex flex-wrap gap-1">
+          {p.rank && <Chip tone="gold">{p.rank}</Chip>}
+          <Chip tone={p.status === "Published" ? "green" : "accent"}>{p.status}</Chip>
+        </div>
+      </div>
+      <div>
+        <p className="text-[15.5px] font-semibold leading-snug text-ink">
+          <span className="mr-1 font-normal text-ink-3">[{n}]</span>
+          {p.title}
+        </p>
+        <p className="mt-1 text-[14px] text-ink-2">
+          <Authors authors={p.authors} />
+        </p>
+        <p className="mt-0.5 text-[14px] italic text-ink-3">
+          {p.venue}
+          {p.publisher ? ` · ${p.publisher}` : ""}
+          {p.location ? ` · ${p.location}` : ""}, {p.year}
+        </p>
+        {(p.note || p.links?.length) && (
+          <div className="mt-2 flex flex-wrap items-center gap-2">
+            {p.note && <Chip tone="gold">🏆 {p.note}</Chip>}
+            {p.links?.map((l) => (
+              <a
+                key={l.href}
+                href={l.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded border border-line px-2 py-0.5 text-[12px] font-medium text-ink-2 hover:border-accent hover:text-accent"
+              >
+                {l.label}
+              </a>
+            ))}
+          </div>
+        )}
+      </div>
+    </li>
+  );
+}
 
-  const itemVariants = {
-    hidden: { opacity: 0, x: -50 },
-    visible: { opacity: 1, x: 0 },
+export default function Publications() {
+  const [filter, setFilter] = useState<(typeof FILTERS)[number]["key"]>("all");
+  const list = useMemo(
+    () => publications.filter((p) => filter === "all" || p.type === filter),
+    [filter],
+  );
+  const counts = {
+    all: publications.length,
+    journal: publications.filter((p) => p.type === "journal").length,
+    conference: publications.filter((p) => p.type === "conference").length,
   };
 
   return (
-    <section id="publications" ref={ref} className="py-20 px-4 bg-gray-50 dark:bg-gray-900/50">
-      <div className="max-w-6xl mx-auto">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-16"
-        >
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Research <span className="gradient-text">Publications</span>
-          </h2>
-          <p className="text-lg text-gray-600 dark:text-gray-400 max-w-3xl mx-auto">
-            Peer-reviewed publications in international conferences and journals
-          </p>
-        </motion.div>
-
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          animate={isInView ? "visible" : "hidden"}
-          className="space-y-6"
-        >
-          {publications.map((pub, index) => (
-            <motion.div
-              key={index}
-              variants={itemVariants}
-              whileHover={{ scale: 1.02 }}
-              className="bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-lg hover:shadow-2xl transition-all border-l-4 border-blue-500"
+    <Section id="publications" title="Publications" kicker="Peer-reviewed research" className="border-t border-line">
+      <div className="mb-2 flex flex-wrap items-center justify-between gap-3">
+        <div className="inline-flex rounded-lg border border-line bg-surface-2 p-1">
+          {FILTERS.map((f) => (
+            <button
+              key={f.key}
+              onClick={() => setFilter(f.key)}
+              className={`rounded-md px-3 py-1.5 text-[13px] font-medium transition-colors ${
+                filter === f.key ? "bg-surface text-ink shadow-sm" : "text-ink-3 hover:text-ink"
+              }`}
             >
-              <div className="flex flex-col md:flex-row gap-6">
-                {/* Icon */}
-                <div className="flex-shrink-0">
-                  <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-600 rounded-xl flex items-center justify-center">
-                    <pub.icon className="w-8 h-8 text-white" />
-                  </div>
-                </div>
-
-                {/* Content */}
-                <div className="flex-1">
-                  <h3 className="text-xl font-bold mb-2 text-gray-900 dark:text-white">
-                    {pub.title}
-                  </h3>
-                  
-                  <div className="flex flex-wrap gap-4 mb-3 text-sm">
-                    <span className="flex items-center gap-1 text-blue-600 dark:text-blue-400 font-semibold">
-                      <HiDocumentText className="w-4 h-4" />
-                      {pub.conference}
-                    </span>
-                    <span className="text-gray-600 dark:text-gray-400">
-                      📚 {pub.publisher}
-                    </span>
-                    <span className="text-gray-600 dark:text-gray-400">
-                      📍 {pub.location}
-                    </span>
-                  </div>
-
-                  <p className="text-gray-600 dark:text-gray-400 mb-4">
-                    {pub.description}
-                  </p>
-
-                  {/* Tags */}
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {pub.tags.map((tag, i) => (
-                      <span
-                        key={i}
-                        className="px-3 py-1 bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400 rounded-full text-sm font-medium"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-
-                  {/* Date & Link */}
-                  <div className="flex flex-wrap items-center justify-between gap-4">
-                    <span className="text-sm text-gray-500 dark:text-gray-400">
-                      {pub.date}
-                    </span>
-                    <a
-                      href={pub.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-2 px-4 py-2 bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-lg hover:shadow-lg transition-all text-sm font-semibold"
-                    >
-                      <HiExternalLink className="w-4 h-4" />
-                      View Paper
-                    </a>
-                  </div>
-                </div>
-              </div>
-            </motion.div>
+              {f.label} <span className="text-ink-3">({counts[f.key]})</span>
+            </button>
           ))}
-        </motion.div>
-
-        {/* Stats */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={isInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ delay: 0.6 }}
-          className="mt-12 grid md:grid-cols-3 gap-6"
-        >
-          <div className="text-center glass rounded-2xl p-6">
-            <div className="text-4xl font-bold gradient-text mb-2">2</div>
-            <div className="text-gray-600 dark:text-gray-400">Springer Publications</div>
-          </div>
-          <div className="text-center glass rounded-2xl p-6">
-            <div className="text-4xl font-bold gradient-text mb-2">3</div>
-            <div className="text-gray-600 dark:text-gray-400">Conference Papers</div>
-          </div>
-          <div className="text-center glass rounded-2xl p-6">
-            <div className="text-4xl font-bold gradient-text mb-2">SCOPUS</div>
-            <div className="text-gray-600 dark:text-gray-400">Indexed Journals</div>
-          </div>
-        </motion.div>
+        </div>
+        <p className="text-[13px] text-ink-3">
+          <strong className="text-ink">Bold</strong> = me. See also{" "}
+          <a className="link" href={scholarUrl} target="_blank" rel="noopener noreferrer">
+            Google Scholar
+          </a>
+          .
+        </p>
       </div>
-    </section>
+      <ol>
+        {list.map((p) => (
+          <PubItem key={p.title} p={p} n={publications.indexOf(p) + 1} />
+        ))}
+      </ol>
+    </Section>
   );
-};
-
-export default Publications;
+}
