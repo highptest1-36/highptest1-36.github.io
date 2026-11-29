@@ -35,17 +35,18 @@ npm run build    # xuất site tĩnh ra thư mục out/
 
 ## Deploy (GitHub Pages)
 
-Site chạy tại **https://highptest1-36.github.io/myself_web**, host miễn phí trên GitHub Pages từ repo `highptest1-36/myself_web`. Workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) tự build và deploy mỗi lần push lên `main`. Repo → **Settings → Pages → Source: GitHub Actions** (để trống Custom domain).
+Site chạy tại **https://highptest1-36.github.io**, host miễn phí trên GitHub Pages từ repo `highptest1-36/highptest1-36.github.io`. Workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) tự build và deploy mỗi lần push lên `main`. Repo → **Settings → Pages → Source: GitHub Actions**.
+
+Workflow tự đọc địa chỉ site từ cài đặt Pages (`actions/configure-pages`), nên khi đổi tên repo hay thêm tên miền **không cần sửa code** đường dẫn. Các repo khác có Pages vẫn chạy ở `https://highptest1-36.github.io/<tên-repo>`.
 
 ### Chuyển sang tên miền riêng sau này (vd `phuchc.space` hoặc `me.phuchc.space`)
 
-1. Tạo file `public/CNAME` chứa tên miền.
-2. Trong `.github/workflows/deploy.yml` đổi `NEXT_PUBLIC_BASE_PATH: /myself_web` thành `NEXT_PUBLIC_BASE_PATH: ""`.
-3. Sửa `siteUrl` trong `data/profile.ts` và link trong header `cv/cv.html` (rồi chạy `python cv/build_cv.py`).
-4. DNS tại Hostinger:
+1. Tạo file `public/CNAME` chứa tên miền; sửa link trong header `cv/cv.html` rồi chạy `python cv/build_cv.py`.
+2. DNS tại Hostinger:
    - Tên miền con `me`: thêm `CNAME me → highptest1-36.github.io`.
    - Tên miền gốc `@`: 4 bản ghi A → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` (thay cho IP server cũ). Giữ nguyên các bản ghi `manager`.
-5. Repo → Settings → Pages → Custom domain: nhập tên miền → Save → tick **Enforce HTTPS**.
+3. Repo → Settings → Pages → Custom domain: nhập tên miền → Save → tick **Enforce HTTPS**.
+4. Push lên `main`.
 
 ## Ghi chú
 

@@ -48,7 +48,7 @@ export const education: TimelineItem[] = [
     period: "2023 – present",
     title: "B.Sc. in Artificial Intelligence",
     org: "FPT University, Ho Chi Minh City",
-    detail: ["Honorable Student of the Trimester (Fall 2025).", "Google Developer Student Club member (2023–2024)."],
+    detail: ["Good Student Award (Fall 2025).", "Google Developer Student Club member (2023–2024)."],
   },
 ];
 

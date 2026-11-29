@@ -93,6 +93,6 @@ export const projects: Project[] = [
     summary:
       "Applied LLM systems built for competitions and research: a LangChain legal question-answering system (Outstanding Paper, 2024), an LLM-orchestrated multi-model forex trading agent (RESFES 2025 finalist) and an AI admissions assistant (ATTACKER 2025 Top 10).",
     tech: ["LangChain", "LLMs", "RAG", "Multi-agent", "FastAPI"],
-    image: "/media/gallery/resfes.jpg",
+    image: "/media/gallery/capstone_2024_group.jpg",
   },
 ];

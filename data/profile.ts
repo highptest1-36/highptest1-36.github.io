@@ -11,7 +11,8 @@ export const profile = {
   photo: "/media/profile/avatar.jpg",
   // Put your up-to-date CV at /public/cv/Cao-Phuc_Ha_CV.pdf and set this to "/cv/Cao-Phuc_Ha_CV.pdf".
   cv: "/cv/Cao-Phuc_Ha_CV.pdf",
-  siteUrl: "https://highptest1-36.github.io/myself_web",
+  // Set at build time by the deploy workflow (actions/configure-pages); fallback below.
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://highptest1-36.github.io",
   ogImage: "/media/profile/avatar.jpg",
   lastUpdated: "November 2026",
 

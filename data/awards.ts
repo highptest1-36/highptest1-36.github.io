@@ -30,8 +30,8 @@ export const awards: Award[] = [
     images: [G + "swin_2026.jpg"],
   },
   {
-    title: "Honorable Student of the Trimester (Fall 2025)",
-    event: "Academic excellence award",
+    title: "Good Student Award (Fall 2025)",
+    event: "Semester academic achievement award",
     organizer: "FPT University",
     date: "Mar 2026",
     year: 2026,
@@ -102,7 +102,7 @@ export const awards: Award[] = [
     date: "Jan 2024",
     year: 2024,
     level: "gold",
-    images: [G + "capstone_2024.jpg", G + "capstone_2024_cert.jpg"],
+    images: [G + "capstone_2024_group.jpg", G + "capstone_2024.jpg", G + "capstone_2024_cert.jpg"],
   },
   // 2023
   {

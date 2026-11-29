@@ -57,7 +57,7 @@ const G = "/media/gallery/";
 export const gallery: GalleryItem[] = [
   { src: G + "gdg_research101.jpg", caption: "Speaker — “Research 101”, GDG on Campus FPTU (2026)" },
   { src: G + "eidt_2026.jpg", caption: "EIDT 2026 — PTIT, Hanoi" },
-  { src: G + "icise_2026.jpg", caption: "ICISE 2026 — Quy Nhon" },
+  { src: G + "icise_2026.jpg", caption: "ATC 2026 — ICISE, Quy Nhon" },
   { src: G + "rtis_2025.jpg", caption: "RTIS 2025 — with Dr. Phu-Nguyen Le" },
   { src: G + "ute_2025.jpg", caption: "3rd Prize — HCMUTE × Fujikura 2025" },
   { src: G + "rmit_2025.jpg", caption: "NAB Innovation Award — RMIT Hackathon 2025" },
