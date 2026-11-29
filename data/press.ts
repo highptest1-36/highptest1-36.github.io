@@ -147,4 +147,9 @@ export const gallery: GalleryItem[] = [
   { src: G + "capstone_2024.jpg", caption: "Outstanding Paper — Global Capstone Conference 2024" },
   { src: G + "sudocode_2024.jpg", caption: "Mentor — Sudo Code 2024 (GDG HCMC)" },
   { src: G + "io_extended.jpg", caption: "Google I/O Extended HCMC" },
+  { src: G + "zalo_2025_drone.jpg", caption: "Building our drone — Zalo AI Challenge 2025 (AeroEyes)" },
+  { src: G + "vscc_2026.jpg", caption: "Team Quantum Apex Lab — Vietnam Supply Chain Challenge" },
+  { src: G + "ceday_2023_b.jpg", caption: "Consolation Prize — UIT Car Racing 2023 (CE Day)" },
+  { src: G + "fptu20_thanhthuy.jpg", caption: "With Miss Vietnam 2022 Huỳnh Thị Thanh Thủy — FPT University's 20th anniversary" },
+  { src: G + "cinetour_2026.jpg", caption: "Cinetour — “Quỷ Nhập Tràng 2”" },
 ];

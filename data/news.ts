@@ -11,7 +11,7 @@ export const news: NewsItem[] = [
   { date: "Sep 2026", text: "Crop-disease paper (Spectral-Adapted ViT on Sentinel-2) accepted in **Journal of King Saud University – CIS (Q1)**.", highlight: true },
   { date: "Aug 2026", text: "Papers accepted at **EIDT 2026**, **SIMC 2026** and **ATC 2026**." },
   { date: "May 2026", text: "**VN-YOLO** accepted in **IEEE Access (Q1)** — real-time small-object detection for UAVs on Jetson Orin Nano.", highlight: true },
-  { date: "Mar 2026", text: "Team 10-Yordle reached the **Top 20 at Swin Hackathon 2026**; received FPT University's **Good Student** award (Fall 2025)." },
+  { date: "Mar 2026", text: "Team 10-Yordle reached the **Top 20 at Swin Hackathon 2026**; received FPT University's **Honorable Student of the Trimester** (“Sinh viên Giỏi”, Fall 2025)." },
   { date: "Jan 2026", text: "Started on-the-job training at **Viet Dynamic JSC**." },
   { date: "Dec 2025", text: "**3rd Prize** at the HCMUTE × Fujikura Autonomous Car Challenge 2025." },
   { date: "Nov 2025", text: "Presented at **EIDT 2025** and **RTIS 2025** — my first two Springer papers." },

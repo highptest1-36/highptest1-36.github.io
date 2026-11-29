@@ -76,7 +76,7 @@ export const profile = {
   stats: [
     { label: "Papers", value: "11" },
     { label: "Q1 journals", value: "2" },
-    { label: "Competition prizes", value: "8+" },
+    { label: "Honors & awards", value: "16" },
     { label: "Startup", value: "1" },
   ],
 

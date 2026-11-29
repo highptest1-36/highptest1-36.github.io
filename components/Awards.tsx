@@ -2,7 +2,8 @@
 
 import { useState } from "react";
 import { HiPhotograph } from "react-icons/hi";
-import { awards } from "@/data/awards";
+import { awards, certificates } from "@/data/awards";
+import { asset } from "@/lib/asset";
 import Lightbox, { type Media } from "./Lightbox";
 import { Section } from "./ui";
 
@@ -63,6 +64,45 @@ export default function Awards() {
           </div>
         ))}
       </div>
+
+      {certificates.length > 0 && (
+        <div id="certificates" className="mt-14 scroll-mt-24">
+          <h3 className="mb-4 text-xs font-semibold uppercase tracking-[0.18em] text-ink-3">
+            Certificates <span className="font-normal normal-case tracking-normal">· {certificates.length}</span>
+          </h3>
+          <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+            {certificates.map((c, i) => (
+              <li key={c.image + c.title}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setItems(certificates.map((x) => ({ src: x.image, caption: `${x.title} — ${x.issuer} (${x.date})` })));
+                    setIdx(i);
+                  }}
+                  className="card group flex h-full w-full flex-col overflow-hidden text-left transition-colors hover:border-accent/50"
+                  aria-label={`View certificate: ${c.title}`}
+                >
+                  <span className="block aspect-[4/3] w-full overflow-hidden bg-white">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={asset(c.image)}
+                      alt={`Certificate — ${c.title}`}
+                      loading="lazy"
+                      className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </span>
+                  <span className="flex flex-1 flex-col border-t border-line px-3 py-2.5">
+                    <span className="text-[13px] font-semibold leading-snug text-ink group-hover:text-accent">{c.title}</span>
+                    <span className="mt-0.5 text-[11.5px] leading-snug text-ink-3">
+                      {c.issuer} · {c.date}
+                    </span>
+                  </span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
       <Lightbox items={items} index={idx} onClose={() => setIdx(null)} onIndex={setIdx} />
     </Section>
   );

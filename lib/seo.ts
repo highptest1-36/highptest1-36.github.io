@@ -2,7 +2,7 @@
 // Everything is generated from /data, so it stays in sync with the visible page.
 import { profile } from "@/data/profile";
 import { publications } from "@/data/publications";
-import { awards } from "@/data/awards";
+import { awards, certificates } from "@/data/awards";
 import { press } from "@/data/press";
 import { startup } from "@/data/startup";
 import { experience, education } from "@/data/experience";
@@ -114,6 +114,8 @@ export function buildLlmsTxt() {
   );
   L.push("", "## Honors and awards", "");
   awards.forEach((a) => L.push(`- ${a.title} — ${a.event}${a.organizer ? `, ${a.organizer}` : ""} (${a.date})`));
+  L.push("", "## Certificates", "");
+  certificates.forEach((c) => L.push(`- ${c.title} — ${c.issuer} (${c.date})`));
   L.push("", `## Startup: ${startup.name}`, "", `${startup.role}. ${strip(startup.pitch)}`, "");
   startup.links.forEach((l) => L.push(`- ${l.label}: ${l.href}`));
   L.push("", "## Press coverage", "");

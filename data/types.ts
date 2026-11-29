@@ -47,6 +47,8 @@ export type Award = {
   images?: string[];
 };
 
+export type Certificate = { title: string; issuer: string; date: string; image: string };
+
 export type TimelineItem = {
   period: string;
   title: string;
