@@ -93,7 +93,7 @@ export default function Contact() {
             <p className="text-[13px] text-ink-3" aria-live="polite">
               {status === "success" && (
                 <span className="inline-flex items-center gap-1 text-emerald-600 dark:text-emerald-400">
-                  <HiCheckCircle className="h-4 w-4" /> Sent — thank you!
+                  <HiCheckCircle className="h-4 w-4" /> Sent - thank you!
                 </span>
               )}
               {status === "error" && <span className="text-red-600">Could not send. Please email me directly.</span>}

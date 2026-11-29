@@ -5,7 +5,7 @@ export const press: PressItem[] = [
   // National news outlets (featured)
   {
     title: "Khát vọng chinh phục tri thức của hai sinh viên xuất sắc",
-    outlet: "VOV2 — Đài Tiếng nói Việt Nam",
+    outlet: "VOV2 - Đài Tiếng nói Việt Nam",
     date: "Nov 11, 2026",
     isoDate: "2026-11-11",
     url: "https://vov2.vov.vn/giao-duc-dao-tao/khat-vong-chinh-phuc-tri-thuc-cua-hai-sinh-vien-xuat-sac-61560.vov2",
@@ -15,7 +15,7 @@ export const press: PressItem[] = [
   },
   {
     title: "Một năm bỏ học làm streamer, trở lại giảng đường và giành học bổng tiến sĩ",
-    outlet: "Tiền Phong — Sinh viên Việt Nam",
+    outlet: "Tiền Phong - Sinh viên Việt Nam",
     date: "Nov 9, 2026",
     isoDate: "2026-11-09",
     url: "https://svvn.tienphong.vn/mot-nam-bo-hoc-lam-streamer-tro-lai-giang-duong-va-gianh-hoc-bong-tien-si-post1892601.tpo",
@@ -105,7 +105,7 @@ export const press: PressItem[] = [
     kind: "university",
   },
   {
-    title: "HSU Vibe Coding Talents 2025 — Đấu trường trí tuệ của thế hệ lập trình viên AI",
+    title: "HSU Vibe Coding Talents 2025 - Đấu trường trí tuệ của thế hệ lập trình viên AI",
     outlet: "Hoa Sen University",
     date: "Oct 14, 2025",
     isoDate: "2025-10-14",
@@ -135,21 +135,21 @@ export const press: PressItem[] = [
 const G = "/media/gallery/";
 
 export const gallery: GalleryItem[] = [
-  { src: G + "gdg_research101.jpg", caption: "Speaker — “Research 101”, GDG on Campus FPTU (2026)" },
-  { src: G + "eidt_2026.jpg", caption: "EIDT 2026 — PTIT, Hanoi" },
-  { src: G + "icise_2026.jpg", caption: "ATC 2026 — ICISE, Quy Nhon" },
-  { src: G + "rtis_2025.jpg", caption: "RTIS 2025 — with Dr. Phu-Nguyen Le" },
-  { src: G + "ute_2025.jpg", caption: "3rd Prize — HCMUTE × Fujikura 2025" },
-  { src: G + "rmit_2025.jpg", caption: "NAB Innovation Award — RMIT Hackathon 2025" },
-  { src: G + "hsu_2025.jpg", caption: "2nd Prize — HSU Vibe Coding Talents 2025" },
+  { src: G + "gdg_research101.jpg", caption: "Speaker - “Research 101”, GDG on Campus FPTU (2026)" },
+  { src: G + "eidt_2026.jpg", caption: "EIDT 2026 - PTIT, Hanoi" },
+  { src: G + "icise_2026.jpg", caption: "ATC 2026 - ICISE, Quy Nhon" },
+  { src: G + "rtis_2025.jpg", caption: "RTIS 2025 - with Dr. Phu-Nguyen Le" },
+  { src: G + "ute_2025.jpg", caption: "3rd Prize - HCMUTE × Fujikura 2025" },
+  { src: G + "rmit_2025.jpg", caption: "NAB Innovation Award - RMIT Hackathon 2025" },
+  { src: G + "hsu_2025.jpg", caption: "2nd Prize - HSU Vibe Coding Talents 2025" },
   { src: G + "swin_2026.jpg", caption: "Pitching at Swin Hackathon 2026" },
   { src: G + "oai_2025.jpg", caption: "Olympiad in AI HCMC 2025" },
-  { src: G + "capstone_2024.jpg", caption: "Outstanding Paper — Global Capstone Conference 2024" },
-  { src: G + "sudocode_2024.jpg", caption: "Mentor — Sudo Code 2024 (GDG HCMC)" },
+  { src: G + "capstone_2024.jpg", caption: "Outstanding Paper - Global Capstone Conference 2024" },
+  { src: G + "sudocode_2024.jpg", caption: "Mentor - Sudo Code 2024 (GDG HCMC)" },
   { src: G + "io_extended.jpg", caption: "Google I/O Extended HCMC" },
-  { src: G + "zalo_2025_drone.jpg", caption: "Building our drone — Zalo AI Challenge 2025 (AeroEyes)" },
-  { src: G + "vscc_2026.jpg", caption: "Team Quantum Apex Lab — Vietnam Supply Chain Challenge" },
-  { src: G + "ceday_2023_b.jpg", caption: "Consolation Prize — UIT Car Racing 2023 (CE Day)" },
-  { src: G + "fptu20_thanhthuy.jpg", caption: "With Miss Vietnam 2022 Huỳnh Thị Thanh Thủy — FPT University's 20th anniversary" },
-  { src: G + "cinetour_2026.jpg", caption: "Cinetour — “Quỷ Nhập Tràng 2”" },
+  { src: G + "zalo_2025_drone.jpg", caption: "Building our drone - Zalo AI Challenge 2025 (AeroEyes)" },
+  { src: G + "vscc_2026.jpg", caption: "Team Quantum Apex Lab - Vietnam Supply Chain Challenge" },
+  { src: G + "ceday_2023_b.jpg", caption: "Consolation Prize - UIT Car Racing 2023 (CE Day)" },
+  { src: G + "fptu20_thanhthuy.jpg", caption: "With Miss Vietnam 2022 Huỳnh Thị Thanh Thủy - FPT University's 20th anniversary" },
+  { src: G + "cinetour_2026.jpg", caption: "Cinetour - “Quỷ Nhập Tràng 2”" },
 ];

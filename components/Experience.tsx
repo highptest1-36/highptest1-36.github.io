@@ -46,7 +46,7 @@ export default function Experience() {
                 <span className="font-semibold text-ink-3">{t.date}</span>
                 <span>
                   <span className="font-medium text-ink">{t.title}</span>
-                  <span className="text-ink-3"> — {t.venue}</span>
+                  <span className="text-ink-3"> - {t.venue}</span>
                 </span>
               </li>
             ))}

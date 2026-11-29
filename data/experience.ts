@@ -4,7 +4,7 @@ export const experience: TimelineItem[] = [
   {
     period: "2026 – present",
     title: "Co-Founder & Project Lead (AI & Cloud)",
-    org: "MiaCortex — Socratic AI tutor for learning Python",
+    org: "MiaCortex - Socratic AI tutor for learning Python",
     detail: ["Lead project execution for a 7-member team; built the AI tutor, mock-interview pipeline and Google Cloud infrastructure."],
   },
   {
@@ -25,20 +25,20 @@ export const experience: TimelineItem[] = [
   },
   {
     period: "Mar 2025 – Apr 2025",
-    title: "AI Developer — Virtual Assistant for FPT",
+    title: "AI Developer - Virtual Assistant for FPT",
     org: "FPT University project",
     detail: ["Offline voice assistant on Jetson Orin Nano: speech recognition + RAG over university documents, with camera-based gesture/object recognition."],
   },
   {
     period: "2023 – present",
     title: "Autonomous Vehicle Developer",
-    org: "Student racing teams — UIT Car Racing, HCMUTE × Fujikura",
+    org: "Student racing teams - UIT Car Racing, HCMUTE × Fujikura",
     detail: ["Lane following, PID/sliding-mode control and obstacle avoidance; Unity simulation to Jetson Nano deployment."],
   },
   {
     period: "Jul 2024 – Nov 2024",
     title: "Academic Team Member",
-    org: "Women Techmakers — Google Developer Group HCMC",
+    org: "Women Techmakers - Google Developer Group HCMC",
     detail: ["Mentored AI learners and designed exercises for Sudo Code 2024; supported DevFest 2024."],
   },
 ];

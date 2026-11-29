@@ -3,7 +3,7 @@ export const profile = {
   name: "Cao-Phuc Ha",
   shortName: "Cao-Phuc Ha",
   nameLocal: "Hà Cao Phúc",
-  // Other spellings people search for — used in search-engine metadata.
+  // Other spellings people search for - used in search-engine metadata.
   alternateNames: ["Hà Cao Phúc", "Ha Cao Phuc", "Cao Phuc Ha", "Phuc Ha Cao", "Phúc Hà Cao", "C.-P. Ha", "PhucHC"],
   title: "AI Undergraduate Researcher",
   affiliation: "FPT University, Ho Chi Minh City",
@@ -20,7 +20,7 @@ export const profile = {
 
   metaTitle: "AI Researcher · Computer Vision, UAVs & Autonomous Systems",
   metaDescription:
-    "Cao-Phuc Ha (Hà Cao Phúc) — AI undergraduate researcher at FPT University HCMC working on efficient computer vision for UAVs, vision-based control for autonomous vehicles and explainable AI. 11 peer-reviewed papers incl. 2 Q1 journals; co-founder of MiaCortex; featured by VietNamNet, Tiền Phong and VOV2.",
+    "Cao-Phuc Ha (Hà Cao Phúc) - AI undergraduate researcher at FPT University HCMC working on efficient computer vision for UAVs, vision-based control for autonomous vehicles and explainable AI. 11 peer-reviewed papers incl. 2 Q1 journals; co-founder of MiaCortex; featured by VietNamNet, Tiền Phong and VOV2.",
   keywords: [
     "Cao-Phuc Ha",
     "Hà Cao Phúc",
@@ -56,10 +56,10 @@ export const profile = {
   announcement: "",
 
   bio: [
-    "I am an undergraduate researcher in **Artificial Intelligence at FPT University, Ho Chi Minh City**. My work focuses on **efficient, real-world AI for autonomous systems** — small-object detection from UAV imagery, vision-based control for self-driving vehicles, and explainable models for predictive maintenance — with an emphasis on models that run in real time on embedded hardware such as NVIDIA Jetson.",
+    "I am an undergraduate researcher in **Artificial Intelligence at FPT University, Ho Chi Minh City**. My work focuses on **efficient, real-world AI for autonomous systems** - small-object detection from UAV imagery, vision-based control for self-driving vehicles, and explainable models for predictive maintenance - with an emphasis on models that run in real time on embedded hardware such as NVIDIA Jetson.",
     "Under the guidance of **Dr. Phu-Nguyen Le**, I have co-authored **11 peer-reviewed papers** since 2025, including **two Q1 journal articles** (IEEE Access; Journal of King Saud University – Computer and Information Sciences) and a journal article in Computers, Materials & Continua.",
     "Beyond research, I build and compete: I have placed in national autonomous-car and AI competitions and hackathons, and I co-founded **MiaCortex**, a Socratic AI tutor that teaches Vietnamese students to think through code rather than copy answers.",
-    "My path has not been a straight line — I paused university for a year to work as a content creator before returning with a much clearer sense of purpose. That story has been featured by VietNamNet, Tiền Phong, VOV2, Một Thế Giới, Ngày Nay and Ybox.",
+    "My path has not been a straight line - I paused university for a year to work as a content creator before returning with a much clearer sense of purpose. That story has been featured by VietNamNet, Tiền Phong, VOV2, Một Thế Giới, Ngày Nay and Ybox.",
   ],
 
   interests: [

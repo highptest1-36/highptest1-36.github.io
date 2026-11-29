@@ -1,4 +1,4 @@
-// Shared content types. Edit files in /data to update the site — no UI code changes needed.
+// Shared content types. Edit files in /data to update the site - no UI code changes needed.
 
 export type LinkItem = { label: string; href: string };
 

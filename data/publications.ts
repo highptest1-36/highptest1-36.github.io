@@ -6,7 +6,7 @@ export const scholarUrl = "https://scholar.google.com/citations?user=4-UzGQwAAAA
 export const ownerAliases = ["Cao-Phuc Ha", "C.-P. Ha", "Ha Cao Phuc", "Phuc Ha Cao"];
 
 // Newest first. Where the final author list is not yet confirmed, `authors`
-// lists only what is known — update it (and add DOI/PDF links) once papers appear online.
+// lists only what is known - update it (and add DOI/PDF links) once papers appear online.
 export const publications: Publication[] = [
   {
     title: "Sample-Efficient Bayesian Optimization of Boundary-Layer Sliding Mode Control for Real-Time Vision-Based Lane Keeping",

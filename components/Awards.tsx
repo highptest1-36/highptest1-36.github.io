@@ -49,7 +49,7 @@ export default function Awards() {
                       <button
                         type="button"
                         onClick={() => {
-                          setItems(a.images!.map((src) => ({ src, caption: `${a.title} — ${a.event}` })));
+                          setItems(a.images!.map((src) => ({ src, caption: `${a.title} - ${a.event}` })));
                           setIdx(0);
                         }}
                         className="hidden shrink-0 items-center gap-1 self-start rounded-md border border-line px-2 py-1 text-[12px] font-medium text-ink-3 hover:border-accent hover:text-accent sm:inline-flex"
@@ -76,7 +76,7 @@ export default function Awards() {
                 <button
                   type="button"
                   onClick={() => {
-                    setItems(certificates.map((x) => ({ src: x.image, caption: `${x.title} — ${x.issuer} (${x.date})` })));
+                    setItems(certificates.map((x) => ({ src: x.image, caption: `${x.title} - ${x.issuer} (${x.date})` })));
                     setIdx(i);
                   }}
                   className="card group flex h-full w-full flex-col overflow-hidden text-left transition-colors hover:border-accent/50"
@@ -86,7 +86,7 @@ export default function Awards() {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={asset(c.image)}
-                      alt={`Certificate — ${c.title}`}
+                      alt={`Certificate - ${c.title}`}
                       loading="lazy"
                       className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
                     />

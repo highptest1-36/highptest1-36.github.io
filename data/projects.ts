@@ -63,7 +63,7 @@ export const projects: Project[] = [
     period: "2026",
     tag: "EIDT · SIMC · ATC 2026",
     summary:
-      "Explainable models for bearing-fault diagnosis and remaining-useful-life prediction in digital-twin settings — a physics-informed transformer tuned with TLBO, an envelope-enhanced BiLSTM with LLM-generated reasoning, and a leakage-aware audit of how such results are evaluated.",
+      "Explainable models for bearing-fault diagnosis and remaining-useful-life prediction in digital-twin settings - a physics-informed transformer tuned with TLBO, an envelope-enhanced BiLSTM with LLM-generated reasoning, and a leakage-aware audit of how such results are evaluated.",
     tech: ["Transformers", "BiLSTM", "LLM reasoning", "Signal processing", "XAI"],
     image: "",
   },
@@ -72,7 +72,7 @@ export const projects: Project[] = [
     period: "2026",
     tag: "JKSU-CIS (Q1) · EAI FISAT 2026",
     summary:
-      "Crop-disease recognition from Sentinel-2 multispectral imagery with a spectral-adapted Vision Transformer, plus TNRD — a field-collected rice-leaf dataset from Tay Ninh with SAM-guided background suppression — and efficient transfer learning for durian leaves.",
+      "Crop-disease recognition from Sentinel-2 multispectral imagery with a spectral-adapted Vision Transformer, plus TNRD - a field-collected rice-leaf dataset from Tay Ninh with SAM-guided background suppression - and efficient transfer learning for durian leaves.",
     tech: ["Vision Transformer", "Sentinel-2", "SAM", "Transfer learning", "Explainability"],
     image: "",
   },

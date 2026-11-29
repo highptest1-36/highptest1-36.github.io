@@ -7,7 +7,7 @@ import { asset } from "@/lib/asset";
 import Lightbox from "./Lightbox";
 import { Section } from "./ui";
 
-const shortOutlet = (o: string) => o.split(" — ")[0].split(" · ")[0];
+const shortOutlet = (o: string) => o.split(" - ")[0].split(" · ")[0];
 
 export default function Press() {
   const [idx, setIdx] = useState<number | null>(null);
@@ -31,7 +31,7 @@ export default function Press() {
             >
               <span className="font-serif text-xl font-semibold text-accent">{shortOutlet(p.outlet)}</span>
               <span className="text-[12px] text-ink-3">
-                {p.outlet.includes(" — ") ? p.outlet.split(" — ")[1] + " · " : ""}
+                {p.outlet.includes(" - ") ? p.outlet.split(" - ")[1] + " · " : ""}
                 {p.date}
               </span>
               <span className="mt-3 flex-1 text-[15px] font-medium leading-snug text-ink group-hover:text-accent">“{p.title}”</span>

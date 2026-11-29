@@ -20,7 +20,7 @@ export default function Projects() {
     <Section id="research" title="Research & Engineering Projects" kicker="From papers to working systems" className="border-t border-line bg-surface-2/50">
       <div className="grid gap-6 md:grid-cols-2">
         {projects.map((p) => {
-          const videos: Media[] = (p.videos || []).map((v) => ({ src: v.src, caption: `${p.title} — ${v.label}`, kind: "video" }));
+          const videos: Media[] = (p.videos || []).map((v) => ({ src: v.src, caption: `${p.title} - ${v.label}`, kind: "video" }));
           return (
             <article key={p.title} className="card flex flex-col overflow-hidden">
               <button

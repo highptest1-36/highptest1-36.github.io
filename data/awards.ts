@@ -7,7 +7,7 @@ export const awards: Award[] = [
   // 2026
   {
     title: "Top 15",
-    event: "StartUp DECIC 2026 — with MiaCortex",
+    event: "StartUp DECIC 2026 - with MiaCortex",
     organizer: "Hanoi University of Industry",
     date: "2026",
     year: 2026,
@@ -23,7 +23,7 @@ export const awards: Award[] = [
   },
   {
     title: "Top 20",
-    event: "Swin Hackathon 2026 — team 10-Yordle",
+    event: "Swin Hackathon 2026 - team 10-Yordle",
     organizer: "Swinburne University of Technology Vietnam",
     date: "Mar 2026",
     year: 2026,
@@ -31,7 +31,7 @@ export const awards: Award[] = [
     images: [G + "swin_2026.jpg", C + "swin_2026_top20.jpg"],
   },
   {
-    title: "Honorable Student of the Trimester — Fall 2025",
+    title: "Honorable Student of the Trimester - Fall 2025",
     event: "Certificate of Merit (“Sinh viên Giỏi”, good-student award)",
     organizer: "FPT University",
     date: "Mar 2026",
@@ -52,7 +52,7 @@ export const awards: Award[] = [
   },
   {
     title: "Top 6, Professional Category",
-    event: "UIT Car Racing 2025 — 14th Autonomous Car Programming Contest",
+    event: "UIT Car Racing 2025 - 14th Autonomous Car Programming Contest",
     organizer: "University of Information Technology, VNU-HCM",
     date: "Nov 2025",
     year: 2025,
@@ -60,8 +60,8 @@ export const awards: Award[] = [
     images: [C + "uitcar_2025.jpg"],
   },
   {
-    title: "9th, Public Leaderboard — AeroEyes track",
-    event: "Zalo AI Challenge 2025 — finding & rescuing with AI-powered drones (team Vibe-Go)",
+    title: "9th, Public Leaderboard - AeroEyes track",
+    event: "Zalo AI Challenge 2025 - finding & rescuing with AI-powered drones (team Vibe-Go)",
     organizer: "Zalo AI",
     date: "Nov 2025",
     year: 2025,
@@ -79,7 +79,7 @@ export const awards: Award[] = [
   },
   {
     title: "2nd Prize",
-    event: "HSU Vibe Coding Talents 2025 — team Zipline",
+    event: "HSU Vibe Coding Talents 2025 - team Zipline",
     organizer: "Hoa Sen University & GDG on Campus",
     date: "Oct 2025",
     year: 2025,
@@ -88,7 +88,7 @@ export const awards: Award[] = [
   },
   {
     title: "Top 10, Incubation Track",
-    event: "ATTACKER 2025 — “UEL Agent”, an AI admissions assistant (team ByteBots)",
+    event: "ATTACKER 2025 - “UEL Agent”, an AI admissions assistant (team ByteBots)",
     organizer: "University of Economics and Law × IDG",
     date: "Sep 2025",
     year: 2025,
@@ -97,7 +97,7 @@ export const awards: Award[] = [
   },
   {
     title: "Finalist",
-    event: "RESFES 2025 Research Festival — “Agent-Trading-Forex: an LLM-orchestrated multi-model architecture”",
+    event: "RESFES 2025 Research Festival - “Agent-Trading-Forex: an LLM-orchestrated multi-model architecture”",
     organizer: "FPT University",
     date: "Aug 2025",
     year: 2025,
@@ -117,7 +117,7 @@ export const awards: Award[] = [
   // 2024
   {
     title: "Top 5",
-    event: "UIT Car Racing 2024 — 13th Autonomous Car Programming Contest",
+    event: "UIT Car Racing 2024 - 13th Autonomous Car Programming Contest",
     organizer: "University of Information Technology, VNU-HCM",
     date: "Nov 2024",
     year: 2024,
@@ -126,7 +126,7 @@ export const awards: Award[] = [
   },
   {
     title: "Outstanding Paper Award",
-    event: "Global Capstone Design Performance Exchange Conference 2024 — legal question answering with LangChain & LLMs",
+    event: "Global Capstone Design Performance Exchange Conference 2024 - legal question answering with LangChain & LLMs",
     organizer: "UEL (VNU-HCM) × Daejeon University, Korea",
     date: "Jan 2024",
     year: 2024,
@@ -136,7 +136,7 @@ export const awards: Award[] = [
   // 2023
   {
     title: "Consolation Prize (Top 4), Professional Track",
-    event: "UIT Car Racing 2023 — 12th Autonomous Car Programming Contest (CE Day)",
+    event: "UIT Car Racing 2023 - 12th Autonomous Car Programming Contest (CE Day)",
     organizer: "University of Information Technology, VNU-HCM",
     date: "2023",
     year: 2023,
@@ -145,7 +145,7 @@ export const awards: Award[] = [
   },
   {
     title: "Top 11",
-    event: "Zalo AI Challenge 2023 — Background Music Generation",
+    event: "Zalo AI Challenge 2023 - Background Music Generation",
     organizer: "Zalo AI",
     date: "Nov 2023",
     year: 2023,
@@ -156,19 +156,19 @@ export const awards: Award[] = [
 // Certificates (participation, presentation, training). Student IDs are redacted in the images.
 export const certificates: Certificate[] = [
   { title: "On-the-Job Training (Jan – May 2026)", issuer: "FPT University × Viet Dynamic JSC", date: "Aug 2026", image: C + "ojt_vietdynamic.jpg" },
-  { title: "EXACT 2026 — 2nd International XAI Challenge (IEEE IJCNN 2026)", issuer: "URA Research Group, HCMUT × University of Naples Parthenope", date: "Jun 2026", image: C + "exact_2026.jpg" },
-  { title: "Paper presentation — SIMC 2026", issuer: "1st Int. Conference on Semantic Intelligence in Massive Computing", date: "Nov 2026", image: C + "simc_2026.jpg" },
-  { title: "Paper presentation — EIDT 2025", issuer: "Ho Chi Minh City Open University (Springer)", date: "Nov 2025", image: C + "eidt_2025.jpg" },
-  { title: "Honorable Student of the Trimester — Fall 2025", issuer: "FPT University", date: "Mar 2026", image: C + "honorable_fall2025.jpg" },
-  { title: "Swin Hackathon 2026 — Top 20 (team 10-Yordle)", issuer: "Swinburne University of Technology Vietnam", date: "Mar 2026", image: C + "swin_2026_top20.jpg" },
-  { title: "Swin Hackathon 2026 — Participant", issuer: "Swinburne University of Technology Vietnam", date: "Mar 2026", image: C + "swin_2026.jpg" },
+  { title: "EXACT 2026 - 2nd International XAI Challenge (IEEE IJCNN 2026)", issuer: "URA Research Group, HCMUT × University of Naples Parthenope", date: "Jun 2026", image: C + "exact_2026.jpg" },
+  { title: "Paper presentation - SIMC 2026", issuer: "1st Int. Conference on Semantic Intelligence in Massive Computing", date: "Nov 2026", image: C + "simc_2026.jpg" },
+  { title: "Paper presentation - EIDT 2025", issuer: "Ho Chi Minh City Open University (Springer)", date: "Nov 2025", image: C + "eidt_2025.jpg" },
+  { title: "Honorable Student of the Trimester - Fall 2025", issuer: "FPT University", date: "Mar 2026", image: C + "honorable_fall2025.jpg" },
+  { title: "Swin Hackathon 2026 - Top 20 (team 10-Yordle)", issuer: "Swinburne University of Technology Vietnam", date: "Mar 2026", image: C + "swin_2026_top20.jpg" },
+  { title: "Swin Hackathon 2026 - Participant", issuer: "Swinburne University of Technology Vietnam", date: "Mar 2026", image: C + "swin_2026.jpg" },
   { title: "Vietnam Supply Chain Challenge 2026 (team Quantum Apex Lab)", issuer: "VILAS × Inchainge", date: "2026", image: C + "vscc_2026.jpg" },
-  { title: "The Fresh Connection — supply-chain business simulation", issuer: "Inchainge", date: "Feb 2026", image: C + "fresh_connection.jpg" },
-  { title: "Vietnam Datathon — Data Storm 2025, Qualifying Round 1", issuer: "Ton Duc Thang University & partners", date: "Feb 2026", image: C + "datastorm_2025.jpg" },
-  { title: "VPBank Technology Hackathon 2025 — Senior Track (team Thủy Mộc)", issuer: "VPBank × AWS", date: "Nov 2025", image: C + "vpbank_2025.jpg" },
-  { title: "UIT Car Racing 2025 — Professional Category", issuer: "University of Information Technology, VNU-HCM", date: "Dec 2025", image: C + "uitcar_2025.jpg" },
+  { title: "The Fresh Connection - supply-chain business simulation", issuer: "Inchainge", date: "Feb 2026", image: C + "fresh_connection.jpg" },
+  { title: "Vietnam Datathon - Data Storm 2025, Qualifying Round 1", issuer: "Ton Duc Thang University & partners", date: "Feb 2026", image: C + "datastorm_2025.jpg" },
+  { title: "VPBank Technology Hackathon 2025 - Senior Track (team Thủy Mộc)", issuer: "VPBank × AWS", date: "Nov 2025", image: C + "vpbank_2025.jpg" },
+  { title: "UIT Car Racing 2025 - Professional Category", issuer: "University of Information Technology, VNU-HCM", date: "Dec 2025", image: C + "uitcar_2025.jpg" },
   { title: "RMIT Hackathon 2025", issuer: "RMIT University Vietnam", date: "Oct 2025", image: C + "rmit_2025.jpg" },
-  { title: "RESFES 2025 — Contestant (team ByteBots)", issuer: "FPT University", date: "Aug 2025", image: C + "resfes_2025.jpg" },
+  { title: "RESFES 2025 - Contestant (team ByteBots)", issuer: "FPT University", date: "Aug 2025", image: C + "resfes_2025.jpg" },
   { title: "UIT Car Racing 2024", issuer: "University of Information Technology, VNU-HCM", date: "Nov 2024", image: C + "uitcar_2024.jpg" },
-  { title: "Google Developer Student Clubs — Member 2023–2024", issuer: "GDSC FPT University HCMC", date: "Sep 2024", image: C + "gdsc_2024.jpg" },
+  { title: "Google Developer Student Clubs - Member 2023–2024", issuer: "GDSC FPT University HCMC", date: "Sep 2024", image: C + "gdsc_2024.jpg" },
 ];

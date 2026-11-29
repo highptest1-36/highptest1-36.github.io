@@ -1,4 +1,4 @@
-// MiaCortex — student startup (FPT University EXE201). Figures are public-safe and dated.
+// MiaCortex - student startup (FPT University EXE201). Figures are public-safe and dated.
 export const startup = {
   name: "MiaCortex",
   slogan: "Ask the right question. Find your own answer.",
@@ -13,15 +13,15 @@ export const startup = {
   pitch:
     "MiaCortex is a Vietnamese-language platform for learning Python and algorithms with a Socratic AI tutor. Instead of handing out solutions, the tutor “Mia” asks guiding questions and gives pseudocode-level hints, so learners build problem-solving skills rather than copy answers. In our validation survey of 62 IT students, 94% reported struggling when self-studying algorithms and 87% were willing to try a tutor that teaches thinking instead of answers.",
   features: [
-    "Socratic AI tutor that never reveals the full solution — guiding questions, hints and “why is my code wrong?” feedback",
+    "Socratic AI tutor that never reveals the full solution - guiding questions, hints and “why is my code wrong?” feedback",
     "In-browser Python IDE (Pyodide/WebAssembly) with auto-grading and a step-by-step variable visualiser",
     "220+ Vietnamese exercises organised into 9 learning paths, plus XP, streaks and leaderboards",
     "AI mock interview: CV scoring, voice or text interview, and a scored feedback report",
-    "Weekly Cup — free online coding contests with prizes, graded by Judge0",
+    "Weekly Cup - free online coding contests with prizes, graded by Judge0",
   ],
   contribution: [
     "Lead the 7-member founding team's project execution: planning, milestones, mentor and course check-ins",
-    "Designed and built the AI layer — Socratic tutor prompting, code hints, CV scoring and the mock-interview pipeline (LLM + speech-to-text / text-to-speech)",
+    "Designed and built the AI layer - Socratic tutor prompting, code hints, CV scoring and the mock-interview pipeline (LLM + speech-to-text / text-to-speech)",
     "Own cloud infrastructure and deployment on Google Cloud (Docker), funded by the Google for Startups Cloud Program",
   ],
   stack: ["Next.js", "React", "Tailwind", "Monaco", "Pyodide", "Prisma", "Gemini 2.5 Flash-Lite", "Google Cloud TTS/STT", "Judge0", "Docker", "Google Cloud"],
@@ -43,7 +43,7 @@ export const startup = {
     { src: "/media/startup/tutor.jpg", caption: "Socratic AI tutor “Mia” guiding a learner on Two Sum" },
     { src: "/media/startup/ide.jpg", caption: "In-browser Python IDE with auto-grading" },
     { src: "/media/startup/interview.jpg", caption: "AI mock interview" },
-    { src: "/media/startup/home.jpg", caption: "Landing page — miacortex.com" },
+    { src: "/media/startup/home.jpg", caption: "Landing page - miacortex.com" },
     { src: "/media/startup/contest.jpg", caption: "Weekly Cup coding contest" },
     { src: "/media/startup/dashboard.jpg", caption: "Learner dashboard with XP and streaks" },
   ],
@@ -51,7 +51,7 @@ export const startup = {
     { date: "Apr 2026", text: "Platform launched at miacortex.com (web + installable PWA)" },
     { date: "Jun 2026", text: "Customer-discovery survey with 62 IT students validates the problem" },
     { date: "2026", text: "Accepted into the Google for Startups Cloud Program (US$2,000 credits)" },
-    { date: "2026", text: "Top 15 — StartUp DECIC 2026, Hanoi University of Industry" },
+    { date: "2026", text: "Top 15 - StartUp DECIC 2026, Hanoi University of Industry" },
     { date: "Oct 2026", text: "First revenue: 12 Pro subscribers; MVP milestone completed (EXE201)" },
     { date: "Oct 2026", text: "Launched Weekly Cup, a free recurring coding contest" },
   ],

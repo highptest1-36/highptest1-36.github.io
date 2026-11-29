@@ -125,7 +125,7 @@ export default function Intro() {
                       rel="noopener noreferrer"
                       className="font-serif text-[17px] font-semibold text-ink-2 transition-colors hover:text-accent"
                     >
-                      {p.outlet.split(" — ")[0]}
+                      {p.outlet.split(" - ")[0]}
                     </a>
                   </li>
                 ))}

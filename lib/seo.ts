@@ -11,7 +11,7 @@ const strip = (s: string) => s.replace(/\*\*/g, "");
 // GitHub Pages may report an http:// URL before HTTPS is enforced; always publish https.
 export const site = profile.siteUrl.replace(/^http:\/\//, "https://").replace(/\/$/, "");
 const personId = `${site}/#person`;
-const shortOutlet = (o: string) => o.split(" — ")[0].split(" · ")[0];
+const shortOutlet = (o: string) => o.split(" - ")[0].split(" · ")[0];
 const miacortexUrl = "https://miacortex.com";
 
 export function buildJsonLd() {
@@ -34,7 +34,7 @@ export function buildJsonLd() {
     alumniOf: { "@type": "CollegeOrUniversity", name: "FPT University" },
     knowsAbout: profile.interests,
     knowsLanguage: ["vi", "en"],
-    award: awards.map((a) => `${a.title} — ${a.event} (${a.year})`),
+    award: awards.map((a) => `${a.title} - ${a.event} (${a.year})`),
     sameAs: profile.links.map((l) => l.href),
     subjectOf: press.map((p) => ({
       "@type": p.kind === "social" ? "SocialMediaPosting" : "NewsArticle",
@@ -74,7 +74,7 @@ export function buildJsonLd() {
         "@type": "ProfilePage",
         "@id": `${site}/#profilepage`,
         url: `${site}/`,
-        name: `${profile.name} (${profile.nameLocal}) — ${profile.metaTitle}`,
+        name: `${profile.name} (${profile.nameLocal}) - ${profile.metaTitle}`,
         isPartOf: { "@id": `${site}/#website` },
         mainEntity: { "@id": personId },
         dateModified: new Date().toISOString().slice(0, 10),
@@ -93,7 +93,7 @@ export function buildJsonLd() {
   };
 }
 
-// https://llmstxt.org — a concise, factual Markdown summary for AI assistants and answer engines.
+// https://llmstxt.org - a concise, factual Markdown summary for AI assistants and answer engines.
 export function buildLlmsTxt() {
   const L: string[] = [];
   L.push(`# ${profile.name} (${profile.nameLocal})`, "");
@@ -113,13 +113,13 @@ export function buildLlmsTxt() {
     )
   );
   L.push("", "## Honors and awards", "");
-  awards.forEach((a) => L.push(`- ${a.title} — ${a.event}${a.organizer ? `, ${a.organizer}` : ""} (${a.date})`));
+  awards.forEach((a) => L.push(`- ${a.title} - ${a.event}${a.organizer ? `, ${a.organizer}` : ""} (${a.date})`));
   L.push("", "## Certificates", "");
-  certificates.forEach((c) => L.push(`- ${c.title} — ${c.issuer} (${c.date})`));
+  certificates.forEach((c) => L.push(`- ${c.title} - ${c.issuer} (${c.date})`));
   L.push("", `## Startup: ${startup.name}`, "", `${startup.role}. ${strip(startup.pitch)}`, "");
   startup.links.forEach((l) => L.push(`- ${l.label}: ${l.href}`));
   L.push("", "## Press coverage", "");
-  press.forEach((p) => L.push(`- [${p.title}](${p.url}) — ${p.outlet}, ${p.date}`));
+  press.forEach((p) => L.push(`- [${p.title}](${p.url}) - ${p.outlet}, ${p.date}`));
   L.push("", "## Links", "");
   L.push(`- Website: ${site}/`, `- CV (PDF): ${site}${profile.cv}`, `- Email: ${profile.email}`);
   profile.links.forEach((l) => L.push(`- ${l.label}: ${l.href}`));

@@ -9,7 +9,7 @@ const sans = Inter({ subsets: ["latin", "vietnamese"], variable: "--font-sans", 
 const serif = Source_Serif_4({ subsets: ["latin", "vietnamese"], variable: "--font-serif", display: "swap" });
 
 const description = profile.metaDescription;
-const fullTitle = `${profile.name} (${profile.nameLocal}) — ${profile.metaTitle}`;
+const fullTitle = `${profile.name} (${profile.nameLocal}) - ${profile.metaTitle}`;
 const ogImage = `${site}${profile.ogImage}`;
 
 export const metadata: Metadata = {

@@ -14,7 +14,7 @@ export default function Startup() {
   const [idx, setIdx] = useState<number | null>(null);
 
   return (
-    <Section id="startup" title="Startup — MiaCortex" kicker="Entrepreneurship" className="border-t border-line">
+    <Section id="startup" title="Startup - MiaCortex" kicker="Entrepreneurship" className="border-t border-line">
       <div className="card overflow-hidden">
         {/* Header band */}
         <div className="flex flex-col gap-5 border-b border-line bg-gradient-to-br from-accent/10 via-transparent to-transparent p-6 sm:flex-row sm:items-center">
