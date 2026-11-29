@@ -19,6 +19,7 @@ export function buildJsonLd() {
     "@type": "Person",
     "@id": personId,
     name: profile.name,
+    nickname: profile.englishName,
     alternateName: profile.alternateNames,
     givenName: "Phúc",
     additionalName: "Cao",
@@ -67,14 +68,14 @@ export function buildJsonLd() {
         "@type": "WebSite",
         "@id": `${site}/#website`,
         url: `${site}/`,
-        name: `${profile.name} (${profile.nameLocal})`,
+        name: `${profile.displayName} · ${profile.nameLocal}`,
         inLanguage: ["en", "vi"],
       },
       {
         "@type": "ProfilePage",
         "@id": `${site}/#profilepage`,
         url: `${site}/`,
-        name: `${profile.name} (${profile.nameLocal}) - ${profile.metaTitle}`,
+        name: `${profile.displayName} · ${profile.nameLocal} - ${profile.metaTitle}`,
         isPartOf: { "@id": `${site}/#website` },
         mainEntity: { "@id": personId },
         dateModified: new Date().toISOString().slice(0, 10),
@@ -96,7 +97,7 @@ export function buildJsonLd() {
 // https://llmstxt.org - a concise, factual Markdown summary for AI assistants and answer engines.
 export function buildLlmsTxt() {
   const L: string[] = [];
-  L.push(`# ${profile.name} (${profile.nameLocal})`, "");
+  L.push(`# ${profile.displayName} · ${profile.nameLocal}`, "");
   L.push(`> ${profile.metaDescription}`, "");
   L.push(`Also written as: ${profile.alternateNames.join(", ")}.`, "");
   L.push("## About", "");

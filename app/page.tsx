@@ -27,7 +27,7 @@ export default function Home() {
       </main>
       <footer className="border-t border-line py-8 text-center text-[13px] text-ink-3">
         <p>
-          © {new Date().getFullYear()} {profile.name} · Last updated {profile.lastUpdated}
+          © {new Date().getFullYear()} {profile.displayName} · Last updated {profile.lastUpdated}
         </p>
       </footer>
     </>

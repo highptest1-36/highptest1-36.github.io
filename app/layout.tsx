@@ -9,7 +9,8 @@ const sans = Inter({ subsets: ["latin", "vietnamese"], variable: "--font-sans", 
 const serif = Source_Serif_4({ subsets: ["latin", "vietnamese"], variable: "--font-serif", display: "swap" });
 
 const description = profile.metaDescription;
-const fullTitle = `${profile.name} (${profile.nameLocal}) - ${profile.metaTitle}`;
+const brand = `${profile.displayName} · ${profile.nameLocal}`;
+const fullTitle = `${brand} - ${profile.metaTitle}`;
 const ogImage = `${site}${profile.ogImage}`;
 
 export const metadata: Metadata = {
@@ -33,13 +34,13 @@ export const metadata: Metadata = {
     title: fullTitle,
     description,
     url: `${site}/`,
-    siteName: `${profile.name} (${profile.nameLocal})`,
+    siteName: brand,
     type: "profile",
     firstName: "Phúc",
     lastName: "Hà",
     locale: "en_US",
     alternateLocale: ["vi_VN"],
-    images: [{ url: ogImage, alt: `${profile.name} (${profile.nameLocal})` }],
+    images: [{ url: ogImage, alt: brand }],
   },
   twitter: { card: "summary_large_image", title: fullTitle, description, images: [ogImage] },
 };

@@ -27,12 +27,12 @@ export default function Intro() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={asset(profile.photo)}
-            alt={profile.name}
+            alt={profile.displayName}
             width={220}
             height={220}
             className="h-52 w-52 rounded-2xl object-cover shadow-sm ring-1 ring-line"
           />
-          <h1 className="mt-5 font-serif text-[1.7rem] font-semibold leading-tight text-ink">{profile.name}</h1>
+          <h1 className="mt-5 font-serif text-[1.7rem] font-semibold leading-tight text-ink">{profile.displayName}</h1>
           <p className="text-sm text-ink-3">{profile.nameLocal}</p>
           <p className="mt-2 text-sm font-medium text-ink-2">{profile.title}</p>
           <p className="text-sm text-ink-3">{profile.affiliation}</p>
