@@ -4,7 +4,7 @@ import type { NewsItem } from "./types";
 export const news: NewsItem[] = [
   { date: "Nov 2026", text: "Paper on **Bayesian-optimised sliding mode control for vision-based lane keeping** accepted in **Computers, Materials & Continua** (first author).", highlight: true },
   { date: "Nov 2026", text: "Presented at **SIMC 2026** (HUB, Ho Chi Minh City) and **EIDT 2026** (PTIT, Hanoi) — two Springer LNEE papers on explainable bearing-fault diagnosis." },
-  { date: "Nov 2026", text: "My journey from a gap year to research was featured by **VOV2, Một Thế Giới, Ngày Nay** and FPT University (see Press below)." },
+  { date: "Nov 2026", text: "My journey from a gap year to research was featured by **VietNamNet, Tiền Phong, VOV2, Một Thế Giới, Ngày Nay, Ybox** and FPT University (see Press below)." },
   { date: "Oct 2026", text: "Gave the talk **“Research 101”** at GDG on Campus FPT University HCMC." },
   { date: "Oct 2026", text: "Three papers accepted at **EAI FISAT 2026** (durian & rice leaf disease, geopolitical risk in ASEAN markets)." },
   { date: "Oct 2026", text: "**MiaCortex** reached its first 12 paying customers and launched the Weekly Cup coding contest." },

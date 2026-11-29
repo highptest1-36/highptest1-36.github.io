@@ -13,7 +13,7 @@ const NAV = [
   { id: "startup", label: "Startup" },
   { id: "awards", label: "Awards" },
   { id: "experience", label: "Experience" },
-  { id: "press", label: "Press" },
+  { id: "press", label: "Media" },
   { id: "contact", label: "Contact" },
 ];
 

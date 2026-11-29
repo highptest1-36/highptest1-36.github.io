@@ -3,40 +3,48 @@ import { Inter, Source_Serif_4 } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { profile } from "@/data/profile";
+import { buildJsonLd, site } from "@/lib/seo";
 
 const sans = Inter({ subsets: ["latin", "vietnamese"], variable: "--font-sans", display: "swap" });
 const serif = Source_Serif_4({ subsets: ["latin", "vietnamese"], variable: "--font-serif", display: "swap" });
 
 const description = profile.metaDescription;
+const fullTitle = `${profile.name} (${profile.nameLocal}) — ${profile.metaTitle}`;
+const ogImage = `${site}${profile.ogImage}`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(profile.siteUrl),
-  title: `${profile.name} — ${profile.metaTitle}`,
+  metadataBase: new URL(`${site}/`),
+  title: fullTitle,
   description,
   keywords: profile.keywords,
-  authors: [{ name: profile.name }],
-  openGraph: {
-    title: `${profile.name} — ${profile.metaTitle}`,
-    description,
-    url: profile.siteUrl,
-    type: "profile",
-    images: [{ url: profile.ogImage }],
+  authors: [{ name: profile.name, url: `${site}/` }],
+  creator: profile.name,
+  alternates: { canonical: `${site}/`, types: { "text/plain": `${site}/llms.txt` } },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
-  twitter: { card: "summary_large_image", title: profile.name, description },
+  verification: {
+    ...(profile.googleSiteVerification ? { google: profile.googleSiteVerification } : {}),
+    ...(profile.bingSiteVerification ? { other: { "msvalidate.01": profile.bingSiteVerification } } : {}),
+  },
+  openGraph: {
+    title: fullTitle,
+    description,
+    url: `${site}/`,
+    siteName: `${profile.name} (${profile.nameLocal})`,
+    type: "profile",
+    firstName: "Phúc",
+    lastName: "Hà",
+    locale: "en_US",
+    alternateLocale: ["vi_VN"],
+    images: [{ url: ogImage, alt: `${profile.name} (${profile.nameLocal})` }],
+  },
+  twitter: { card: "summary_large_image", title: fullTitle, description, images: [ogImage] },
 };
 
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  name: profile.name,
-  alternateName: profile.nameLocal,
-  url: profile.siteUrl,
-  image: `${profile.siteUrl}${profile.photo}`,
-  jobTitle: profile.title,
-  affiliation: { "@type": "CollegeOrUniversity", name: "FPT University" },
-  email: `mailto:${profile.email}`,
-  sameAs: profile.links.map((l) => l.href),
-};
+const jsonLd = buildJsonLd();
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (

@@ -2,6 +2,7 @@ import { HiMail, HiDownload, HiLocationMarker } from "react-icons/hi";
 import { FaGithub, FaLinkedin, FaOrcid, FaResearchgate, FaFacebook, FaTiktok } from "react-icons/fa";
 import { SiGooglescholar } from "react-icons/si";
 import { profile } from "@/data/profile";
+import { press } from "@/data/press";
 import { asset } from "@/lib/asset";
 import { Rich } from "./ui";
 
@@ -14,6 +15,8 @@ const ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
   Facebook: FaFacebook,
   TikTok: FaTiktok,
 };
+
+const featuredIn = press.filter((p) => p.featured);
 
 export default function Intro() {
   return (
@@ -86,6 +89,11 @@ export default function Intro() {
               </p>
             ))}
           </div>
+          {profile.bioVi && (
+            <p lang="vi" className="mt-4 border-l-2 border-accent/40 pl-3 text-[14px] leading-6 text-ink-3">
+              {profile.bioVi}
+            </p>
+          )}
 
           <h3 className="mt-8 text-xs font-semibold uppercase tracking-[0.18em] text-ink-3">Research interests</h3>
           <div className="mt-3 flex flex-wrap gap-2">
@@ -104,6 +112,31 @@ export default function Intro() {
               </div>
             ))}
           </dl>
+
+          {featuredIn.length > 0 && (
+            <div className="mt-8">
+              <h3 className="text-xs font-semibold uppercase tracking-[0.18em] text-ink-3">Featured in</h3>
+              <ul className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2">
+                {featuredIn.map((p) => (
+                  <li key={p.url}>
+                    <a
+                      href={p.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-serif text-[17px] font-semibold text-ink-2 transition-colors hover:text-accent"
+                    >
+                      {p.outlet.split(" — ")[0]}
+                    </a>
+                  </li>
+                ))}
+                <li>
+                  <a href="#press" className="text-[13px] font-medium text-accent hover:underline">
+                    All {press.length} articles →
+                  </a>
+                </li>
+              </ul>
+            </div>
+          )}
         </div>
       </div>
     </section>

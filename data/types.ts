@@ -57,11 +57,14 @@ export type TimelineItem = {
 };
 
 export type PressItem = {
-  title: string;
+  title: string; // headline exactly as published
   outlet: string;
-  date: string;
+  date: string; // display date
+  isoDate?: string; // YYYY-MM-DD, used for search-engine structured data
   url: string;
   lang: "VI" | "EN";
+  kind?: "news" | "university" | "social";
+  featured?: boolean; // national news outlets shown as large cards
 };
 
 export type GalleryItem = { src: string; caption: string };

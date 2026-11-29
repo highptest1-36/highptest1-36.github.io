@@ -48,6 +48,19 @@ Workflow tự đọc địa chỉ site từ cài đặt Pages (`actions/configur
 3. Repo → Settings → Pages → Custom domain: nhập tên miền → Save → tick **Enforce HTTPS**.
 4. Push lên `main`.
 
+## SEO & tìm kiếm (Google, Bing, ChatGPT, Perplexity…)
+
+Site tự sinh từ dữ liệu trong `data/`:
+
+- Thẻ meta, Open Graph và dữ liệu cấu trúc **schema.org** (`Person`, `ProfilePage`, `ScholarlyArticle`, `NewsArticle`) — giúp Google hiểu các tên `Hà Cao Phúc` / `Cao-Phuc Ha` / `Ha Cao Phuc` là cùng một người.
+- `/sitemap.xml`, `/robots.txt` (cho phép mọi bot, kể cả bot AI) và `/llms.txt` (bản tóm tắt cho trợ lý AI).
+
+Việc cần làm một lần để được lập chỉ mục nhanh:
+
+1. **Google Search Console** → thêm property dạng *URL prefix* `https://highptest1-36.github.io/` → chọn xác minh bằng *HTML tag* → copy giá trị `content="..."` vào `googleSiteVerification` trong `data/profile.ts` → push → bấm Verify → mục *Sitemaps* gửi `sitemap.xml` → *URL Inspection* → *Request indexing*.
+2. **Bing Webmaster Tools** (nguồn cho ChatGPT Search, Copilot): có thể *Import from Google Search Console*, hoặc dán mã vào `bingSiteVerification`.
+3. Gắn link site vào mọi hồ sơ: Google Scholar (Homepage), ORCID (Websites), ResearchGate, LinkedIn, GitHub profile, bio TikTok/Facebook, website MiaCortex. Liên kết hai chiều giúp Google nối các hồ sơ thành một người.
+
 ## Ghi chú
 
 - `repo_achievement/`, `image/`, `video/` là tư liệu gốc, **không** được đưa lên GitHub (xem `.gitignore`) vì chứa giấy tờ cá nhân (mã số sinh viên, email chấp nhận bài…).
