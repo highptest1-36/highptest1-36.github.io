@@ -8,7 +8,8 @@ import { startup } from "@/data/startup";
 import { experience, education } from "@/data/experience";
 
 const strip = (s: string) => s.replace(/\*\*/g, "");
-export const site = profile.siteUrl.replace(/\/$/, "");
+// GitHub Pages may report an http:// URL before HTTPS is enforced; always publish https.
+export const site = profile.siteUrl.replace(/^http:\/\//, "https://").replace(/\/$/, "");
 const personId = `${site}/#person`;
 const shortOutlet = (o: string) => o.split(" — ")[0].split(" · ")[0];
 const miacortexUrl = "https://miacortex.com";
