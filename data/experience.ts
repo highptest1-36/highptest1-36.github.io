@@ -2,19 +2,19 @@ import type { TimelineItem } from "./types";
 
 export const experience: TimelineItem[] = [
   {
-    period: "2026 – present",
+    period: "2026 - present",
     title: "Co-Founder & Project Lead (AI & Cloud)",
     org: "MiaCortex - Socratic AI tutor for learning Python",
     detail: ["Lead project execution for a 7-member team; built the AI tutor, mock-interview pipeline and Google Cloud infrastructure."],
   },
   {
-    period: "Jan 2026 – May 2026",
+    period: "Jan 2026 - May 2026",
     title: "On-the-Job Training (Internship)",
     org: "Viet Dynamic Joint Stock Company",
     location: "Ho Chi Minh City",
   },
   {
-    period: "2025 – present",
+    period: "2025 - present",
     title: "Undergraduate Researcher",
     org: "Advised by Dr. Phu-Nguyen Le",
     detail: [
@@ -24,19 +24,19 @@ export const experience: TimelineItem[] = [
     ],
   },
   {
-    period: "Mar 2025 – Apr 2025",
+    period: "Mar 2025 - Apr 2025",
     title: "AI Developer - Virtual Assistant for FPT",
     org: "FPT University project",
     detail: ["Offline voice assistant on Jetson Orin Nano: speech recognition + RAG over university documents, with camera-based gesture/object recognition."],
   },
   {
-    period: "2023 – present",
+    period: "2023 - present",
     title: "Autonomous Vehicle Developer",
     org: "Student racing teams - UIT Car Racing, HCMUTE × Fujikura",
     detail: ["Lane following, PID/sliding-mode control and obstacle avoidance; Unity simulation to Jetson Nano deployment."],
   },
   {
-    period: "Jul 2024 – Nov 2024",
+    period: "Jul 2024 - Nov 2024",
     title: "Academic Team Member",
     org: "Women Techmakers - Google Developer Group HCMC",
     detail: ["Mentored AI learners and designed exercises for Sudo Code 2024; supported DevFest 2024."],
@@ -45,10 +45,10 @@ export const experience: TimelineItem[] = [
 
 export const education: TimelineItem[] = [
   {
-    period: "2023 – present",
+    period: "2023 - present",
     title: "B.Sc. in Artificial Intelligence",
     org: "FPT University, Ho Chi Minh City",
-    detail: ["Honorable Student of the Trimester (“Sinh viên Giỏi”), Fall 2025.", "Google Developer Student Club member (2023–2024)."],
+    detail: ["Honorable Student of the Trimester (“Sinh viên Giỏi”), Fall 2025.", "Google Developer Student Club member (2023-2024)."],
   },
 ];
 

@@ -3,7 +3,7 @@ export const startup = {
   name: "MiaCortex",
   slogan: "Ask the right question. Find your own answer.",
   role: "Co-Founder · Project Lead (AI & Cloud)",
-  period: "2026 – present",
+  period: "2026 - present",
   logo: "/media/startup/logo.jpg",
   links: [
     { label: "miacortex.com", href: "https://miacortex.com" },

@@ -155,7 +155,7 @@ export const awards: Award[] = [
 
 // Certificates (participation, presentation, training). Student IDs are redacted in the images.
 export const certificates: Certificate[] = [
-  { title: "On-the-Job Training (Jan – May 2026)", issuer: "FPT University × Viet Dynamic JSC", date: "Aug 2026", image: C + "ojt_vietdynamic.jpg" },
+  { title: "On-the-Job Training (Jan - May 2026)", issuer: "FPT University × Viet Dynamic JSC", date: "Aug 2026", image: C + "ojt_vietdynamic.jpg" },
   { title: "EXACT 2026 - 2nd International XAI Challenge (IEEE IJCNN 2026)", issuer: "URA Research Group, HCMUT × University of Naples Parthenope", date: "Jun 2026", image: C + "exact_2026.jpg" },
   { title: "Paper presentation - SIMC 2026", issuer: "1st Int. Conference on Semantic Intelligence in Massive Computing", date: "Nov 2026", image: C + "simc_2026.jpg" },
   { title: "Paper presentation - EIDT 2025", issuer: "Ho Chi Minh City Open University (Springer)", date: "Nov 2025", image: C + "eidt_2025.jpg" },
@@ -170,5 +170,5 @@ export const certificates: Certificate[] = [
   { title: "RMIT Hackathon 2025", issuer: "RMIT University Vietnam", date: "Oct 2025", image: C + "rmit_2025.jpg" },
   { title: "RESFES 2025 - Contestant (team ByteBots)", issuer: "FPT University", date: "Aug 2025", image: C + "resfes_2025.jpg" },
   { title: "UIT Car Racing 2024", issuer: "University of Information Technology, VNU-HCM", date: "Nov 2024", image: C + "uitcar_2024.jpg" },
-  { title: "Google Developer Student Clubs - Member 2023–2024", issuer: "GDSC FPT University HCMC", date: "Sep 2024", image: C + "gdsc_2024.jpg" },
+  { title: "Google Developer Student Clubs - Member 2023-2024", issuer: "GDSC FPT University HCMC", date: "Sep 2024", image: C + "gdsc_2024.jpg" },
 ];

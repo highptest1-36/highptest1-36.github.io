@@ -5,7 +5,7 @@ const R = "/media/research/";
 export const projects: Project[] = [
   {
     title: "Real-Time Small-Object Detection for UAVs",
-    period: "2025 – 2026",
+    period: "2025 - 2026",
     tag: "IEEE Access (Q1) · RTIS 2025",
     summary:
       "Drone imagery is dominated by tiny, densely packed objects that standard detectors miss. VN-YOLO preserves fine detail and recalibrates multi-scale features so small objects survive the network, while staying light enough to run in real time on a Jetson Orin Nano.",
@@ -19,7 +19,7 @@ export const projects: Project[] = [
   },
   {
     title: "Vision-Based Lane Keeping with Sliding Mode Control",
-    period: "2024 – 2026",
+    period: "2024 - 2026",
     tag: "EIDT 2025 · CMC",
     summary:
       "A lane-keeping controller that couples Hough-transform lane perception with boundary-layer sliding mode control, validated in a Unity simulator and on physical cars. Follow-up work tunes the controller with sample-efficient Bayesian optimisation.",
@@ -32,7 +32,7 @@ export const projects: Project[] = [
   },
   {
     title: "Autonomous Racing Cars",
-    period: "2023 – 2025",
+    period: "2023 - 2025",
     tag: "3rd Prize · HCMUTE × Fujikura 2025",
     summary:
       "Perception and control stack for student autonomous-car competitions: lane and sign detection, PID/sliding-mode steering and obstacle avoidance, developed in simulation and deployed on Jetson-powered cars.",
@@ -45,7 +45,7 @@ export const projects: Project[] = [
   },
   {
     title: "Multimodal Edge AI on NVIDIA Jetson",
-    period: "2024 – 2025",
+    period: "2024 - 2025",
     tag: "Edge AI",
     summary:
       "Running vision-language and open-vocabulary models fully on-device: Live LLaVA scene understanding, OWL-ViT / NanoOWL detection, and an offline voice assistant for FPT University using speech recognition and retrieval-augmented generation.",
@@ -88,7 +88,7 @@ export const projects: Project[] = [
   },
   {
     title: "LLM Agents & Applied NLP",
-    period: "2024 – 2025",
+    period: "2024 - 2025",
     tag: "Outstanding Paper 2024",
     summary:
       "Applied LLM systems built for competitions and research: a LangChain legal question-answering system (Outstanding Paper, 2024), an LLM-orchestrated multi-model forex trading agent (RESFES 2025 finalist) and an AI admissions assistant (ATTACKER 2025 Top 10).",

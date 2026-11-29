@@ -23,7 +23,7 @@ export const publications: Publication[] = [
   {
     title: "Spectral-Adapted Vision Transformer for Multi-Class Crop Disease Classification from Sentinel-2 Multispectral Imagery",
     authors: ["…", "Cao-Phuc Ha", "…"], // full author list to be added
-    venue: "Journal of King Saud University – Computer and Information Sciences",
+    venue: "Journal of King Saud University - Computer and Information Sciences",
     venueShort: "JKSU-CIS",
     type: "journal",
     year: 2026,

@@ -89,7 +89,7 @@ export const press: PressItem[] = [
     kind: "university",
   },
   {
-    title: "Sinh viên Trường Đại học FPT đạt công bố Q1 – Tạp chí IEEE Access với nghiên cứu về Trí tuệ nhân tạo",
+    title: "Sinh viên Trường Đại học FPT đạt công bố Q1 - Tạp chí IEEE Access với nghiên cứu về Trí tuệ nhân tạo",
     outlet: "FPT University HCMC",
     date: "2026",
     url: "https://daihoc.fpt.edu.vn/hcm/sinh-vien-truong-dai-hoc-fpt-dat-cong-bo-q1-tap-chi-ieee-access-voi-nghien-cuu-ve-tri-tue-nhan-tao/",

@@ -8,7 +8,7 @@ export const news: NewsItem[] = [
   { date: "Oct 2026", text: "Gave the talk **“Research 101”** at GDG on Campus FPT University HCMC." },
   { date: "Oct 2026", text: "Three papers accepted at **EAI FISAT 2026** (durian & rice leaf disease, geopolitical risk in ASEAN markets)." },
   { date: "Oct 2026", text: "**MiaCortex** reached its first 12 paying customers and launched the Weekly Cup coding contest." },
-  { date: "Sep 2026", text: "Crop-disease paper (Spectral-Adapted ViT on Sentinel-2) accepted in **Journal of King Saud University – CIS (Q1)**.", highlight: true },
+  { date: "Sep 2026", text: "Crop-disease paper (Spectral-Adapted ViT on Sentinel-2) accepted in **Journal of King Saud University - CIS (Q1)**.", highlight: true },
   { date: "Aug 2026", text: "Papers accepted at **EIDT 2026**, **SIMC 2026** and **ATC 2026**." },
   { date: "May 2026", text: "**VN-YOLO** accepted in **IEEE Access (Q1)** - real-time small-object detection for UAVs on Jetson Orin Nano.", highlight: true },
   { date: "Mar 2026", text: "Team 10-Yordle reached the **Top 20 at Swin Hackathon 2026**; received FPT University's **Honorable Student of the Trimester** (“Sinh viên Giỏi”, Fall 2025)." },
