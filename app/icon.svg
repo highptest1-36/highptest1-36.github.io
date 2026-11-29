@@ -1,10 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <rect width="100" height="100" rx="20" fill="url(#gradient)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <defs>
-    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#0B1430"/>
     </linearGradient>
+    <linearGradient id="star" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFF7D6"/>
+      <stop offset="0.45" stop-color="#FCD34D"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FCD34D" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FCD34D" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <text x="50" y="70" font-size="60" text-anchor="middle" fill="white">🤖</text>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <circle cx="31" cy="33" r="22" fill="url(#glow)"/>
+  <path d="M31 9 C33 26 38 31 55 33 C38 35 33 40 31 57 C29 40 24 35 7 33 C24 31 29 26 31 9 Z" fill="url(#star)"/>
+  <path d="M50 8 C50.6 12.2 51.8 13.4 56 14 C51.8 14.6 50.6 15.8 50 20 C49.4 15.8 48.2 14.6 44 14 C48.2 13.4 49.4 12.2 50 8 Z" fill="#FFF7D6"/>
 </svg>
