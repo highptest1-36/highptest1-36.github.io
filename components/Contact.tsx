@@ -1,7 +1,7 @@
 import { HiMail, HiAcademicCap, HiDownload } from "react-icons/hi";
 import { profile } from "@/data/profile";
 import { asset } from "@/lib/asset";
-import { SOCIAL_ICONS } from "./socialIcons";
+import SocialBadge from "./SocialBadge";
 import { Section } from "./ui";
 
 export default function Contact() {
@@ -39,23 +39,20 @@ export default function Contact() {
           <p className="text-[13.5px] text-ink-3">Based in {profile.location}.</p>
         </div>
 
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-          {profile.links.map((l) => {
-            const Icon = SOCIAL_ICONS[l.label];
-            return (
-              <li key={l.label}>
-                <a
-                  href={l.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="card flex items-center gap-2.5 whitespace-nowrap px-3 py-3 text-[14px] font-medium text-ink-2 transition-colors hover:border-accent/50 hover:text-accent"
-                >
-                  {Icon && <Icon className="h-5 w-5 shrink-0" />}
-                  {l.label}
-                </a>
-              </li>
-            );
-          })}
+        <ul className="grid grid-cols-2 gap-3 self-start">
+          {profile.links.map((l) => (
+            <li key={l.label}>
+              <a
+                href={l.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="card flex items-center gap-2.5 whitespace-nowrap px-3 py-2.5 text-[14px] font-medium text-ink-2 transition-all hover:-translate-y-0.5 hover:border-accent/50 hover:text-accent hover:shadow-md"
+              >
+                <SocialBadge label={l.label} size={26} />
+                {l.label}
+              </a>
+            </li>
+          ))}
         </ul>
       </div>
     </Section>

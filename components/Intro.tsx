@@ -3,7 +3,7 @@ import { profile } from "@/data/profile";
 import { press } from "@/data/press";
 import { asset } from "@/lib/asset";
 import { Rich } from "./ui";
-import { SOCIAL_ICONS as ICONS } from "./socialIcons";
+import SocialBadge from "./SocialBadge";
 
 const featuredIn = press.filter((p) => p.featured);
 
@@ -33,23 +33,20 @@ export default function Intro() {
             <HiMail className="h-4 w-4" /> {profile.email}
           </a>
 
-          <div className="mt-4 flex flex-wrap justify-center gap-1 md:justify-start">
-            {profile.links.map((l) => {
-              const Icon = ICONS[l.label];
-              return (
-                <a
-                  key={l.label}
-                  href={l.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={l.label}
-                  title={l.label}
-                  className="rounded-lg border border-line bg-surface p-[7px] text-ink-3 transition-colors hover:border-accent/40 hover:text-accent"
-                >
-                  {Icon ? <Icon className="h-4 w-4" /> : l.label}
-                </a>
-              );
-            })}
+          <div className="mt-4 flex flex-wrap justify-center gap-1.5 md:justify-start">
+            {profile.links.map((l) => (
+              <a
+                key={l.label}
+                href={l.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={l.label}
+                title={l.label}
+                className="rounded-full transition-transform hover:-translate-y-0.5 hover:shadow-md"
+              >
+                <SocialBadge label={l.label} size={30} />
+              </a>
+            ))}
           </div>
 
           {profile.cv && (
