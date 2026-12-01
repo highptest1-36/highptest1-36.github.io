@@ -121,7 +121,7 @@ export function buildLlmsTxt() {
   L.push("", "## Certificates", "");
   certificates.forEach((c) => L.push(`- ${c.title} - ${c.issuer} (${c.date})`));
   L.push("", `## Startup: ${startup.name}`, "", `${startup.role}. ${strip(startup.pitch)}`, "");
-  L.push(`Founding team: ${startup.team.map((m) => `${m.name} (${m.role})`).join("; ")}. Mentor: ${startup.mentor}.`, "");
+  L.push(`Founding team: ${startup.team.map((m) => `${m.name} (${m.role})`).join("; ")}.`, "");
   startup.links.forEach((l) => L.push(`- ${l.label}: ${l.href}`));
   L.push("", "## Press coverage", "");
   press.forEach((p) => L.push(`- [${p.title}](${p.url}) - ${p.outlet}, ${p.date}`));

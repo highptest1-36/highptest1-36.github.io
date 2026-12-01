@@ -136,7 +136,21 @@ export default function Startup() {
             <h4 className="text-xs font-semibold uppercase tracking-[0.18em] text-ink-3">
               Founding team <span className="font-normal normal-case tracking-normal">· {s.team.length} members</span>
             </h4>
-            <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {s.orgChart && (
+              <button
+                type="button"
+                onClick={() => {
+                  setItems([{ src: s.orgChart, caption: "MiaCortex - organisation chart" }]);
+                  setIdx(0);
+                }}
+                className="mt-3 block w-full overflow-hidden rounded-lg bg-white ring-1 ring-line transition-shadow hover:shadow-md"
+                aria-label="View MiaCortex organisation chart"
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={asset(s.orgChart)} alt="MiaCortex organisation chart" loading="lazy" className="h-auto w-full" />
+              </button>
+            )}
+            <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
               {s.team.map((m) => (
                 <li
                   key={m.name}
@@ -148,7 +162,6 @@ export default function Startup() {
                 </li>
               ))}
             </ul>
-            {s.mentor && <p className="mt-3 text-[13px] text-ink-3">Mentor: {s.mentor}</p>}
           </div>
         )}
       </div>

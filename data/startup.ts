@@ -10,7 +10,7 @@ export const startup = {
     { name: "Trần Tấn Phát", role: "CFO", focus: "Finance, budgeting, metrics and revenue" },
     { name: "Phan Đức Hưng", role: "COO", focus: "Operations, direct sales and customer care" },
   ] as { name: string; role: string; focus: string; me?: boolean }[],
-  mentor: "Dr. Phan Thị Diệu Hà, FPT University",
+  orgChart: "/media/startup/org_chart.jpg",
   name: "MiaCortex",
   slogan: "Ask the right question. Find your own answer.",
   role: "Co-Founder · Project Lead (AI & Cloud)",
