@@ -147,21 +147,15 @@ export default function Startup() {
                 aria-label="View MiaCortex organisation chart"
               >
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={asset(s.orgChart)} alt="MiaCortex organisation chart" loading="lazy" className="h-auto w-full" />
+                <img
+                  src={asset(s.orgChart)}
+                  alt={`MiaCortex organisation chart: ${s.team.map((m) => `${m.name} (${m.role})`).join(", ")}`}
+                  loading="lazy"
+                  className="h-auto w-full"
+                />
               </button>
             )}
-            <ul className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-              {s.team.map((m) => (
-                <li
-                  key={m.name}
-                  className={`rounded-lg border px-4 py-3 ${m.me ? "border-accent/50 bg-accent/5" : "border-line bg-surface-2/60"}`}
-                >
-                  <p className="text-[14.5px] font-semibold text-ink">{m.name}</p>
-                  <p className="text-[12px] font-semibold uppercase tracking-wide text-accent">{m.role}</p>
-                  <p className="mt-1 text-[13px] leading-5 text-ink-3">{m.focus}</p>
-                </li>
-              ))}
-            </ul>
+            {s.orgChart && <p className="mt-2 text-[12px] text-ink-3 sm:hidden">Tap the chart to enlarge.</p>}
           </div>
         )}
       </div>

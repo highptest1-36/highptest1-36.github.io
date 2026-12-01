@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { width: 1920px; height: 1000px; background: #fff; font-family: "Be Vietnam Pro", "Inter", Arial, sans-serif; color: #111827; }
+  .page { padding: 34px 40px 0; position: relative; height: 100%; }
+  header { display: flex; justify-content: space-between; align-items: flex-end; padding: 0 0 22px; margin: 0 2px; border-bottom: 2px solid #e5e7eb; }
+  .brand { display: flex; align-items: center; gap: 14px; font-size: 34px; font-weight: 600; }
+  .brand img { width: 56px; height: 56px; border-radius: 12px; }
+  .title { text-align: right; }
+  .title h1 { font-size: 34px; font-weight: 700; }
+  .title p { font-size: 20px; color: #6b7280; margin-top: 2px; }
+
+  .lead { width: 700px; margin: 0 auto; border: 2px solid #cbd5e1; border-radius: 12px; display: flex; align-items: center; gap: 26px; padding: 18px 30px; background: #fff; position: relative; }
+  .lead.top { margin-top: 30px; border-top: 5px solid #1f2937; }
+  .lead .role { font-size: 15px; letter-spacing: 0.14em; font-weight: 600; color: #4b5563; text-transform: uppercase; }
+  .lead h2 { font-size: 34px; font-weight: 700; margin: 4px 0 6px; }
+  .lead p { font-size: 18px; color: #4b5563; line-height: 1.4; }
+  .avatar { border-radius: 50%; overflow: hidden; flex: none; border: 2px solid #9ca3af; background: #e5e7eb; }
+  .avatar img { width: 110%; height: 110%; margin: -5%; object-fit: cover; display: block; }
+  .lead .avatar { width: 108px; height: 108px; }
+
+  .vline { width: 2px; background: #9ca3af; margin: 0 auto; }
+  .branch { position: relative; height: 70px; }
+  .branch .h { position: absolute; top: 34px; left: 104px; right: 104px; height: 2px; background: #9ca3af; }
+  .branch .stem { position: absolute; left: 50%; top: 0; width: 2px; height: 34px; background: #9ca3af; transform: translateX(-1px); }
+  .branch .drop { position: absolute; top: 34px; width: 2px; height: 36px; background: #9ca3af; }
+
+  .team { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+  .card { border: 2px solid #cbd5e1; border-radius: 12px; padding: 20px 18px 22px; text-align: center; }
+  .card .avatar { width: 128px; height: 128px; margin: 0 auto 16px; }
+  .card h3 { font-size: 24px; font-weight: 700; }
+  .card .abbr { font-size: 17px; font-weight: 700; letter-spacing: 0.16em; margin-top: 6px; }
+  .card .full { font-size: 16px; color: #6b7280; margin-top: 2px; }
+  .card hr { border: 0; border-top: 1.5px solid #e5e7eb; margin: 14px 8px; }
+  .card p { font-size: 16.5px; color: #4b5563; line-height: 1.45; }
+  footer { position: absolute; bottom: 22px; right: 42px; font-size: 18px; color: #6b7280; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="brand"><img src="logo.png" alt=""> MiaCortex</div>
+    <div class="title"><h1>Organisation Chart</h1><p>Founder and six FPT University students</p></div>
+  </header>
+
+  <div class="lead top">
+    <div class="avatar"><img src="minhanh.jpg" alt=""></div>
+    <div>
+      <div class="role">Founder &amp; CEO</div>
+      <h2>Nguyễn Vũ Minh Ánh</h2>
+      <p>Founded MiaCortex; leads product vision and the Socratic teaching method</p>
+    </div>
+  </div>
+  <div class="vline" style="height:34px"></div>
+  <div class="lead">
+    <div class="avatar" style="width:96px;height:96px"><img src="phuc.jpg" alt=""></div>
+    <div>
+      <div class="role">Co-Founder · Project Lead · AI &amp; Cloud</div>
+      <h2>Hà Cao Phúc</h2>
+      <p>Project coordination and roadmap, AI tutor development, server infrastructure</p>
+    </div>
+  </div>
+
+  <div class="branch">
+    <div class="stem"></div><div class="h"></div>
+    <div class="drop" style="left:calc(10% - 1px)"></div>
+    <div class="drop" style="left:calc(30% - 1px)"></div>
+    <div class="drop" style="left:calc(50% - 1px)"></div>
+    <div class="drop" style="left:calc(70% - 1px)"></div>
+    <div class="drop" style="left:calc(90% - 1px)"></div>
+  </div>
+
+  <div class="team">
+    <div class="card"><div class="avatar"><img src="minh.jpg" alt=""></div><h3>Lê Hoàng Minh</h3><div class="abbr">CTO</div><div class="full">Chief Technology Officer</div><hr><p>Product development, technical quality, website and SEO</p></div>
+    <div class="card"><div class="avatar"><img src="thuong.jpg" alt=""></div><h3>Lê Ngọc Thương</h3><div class="abbr">CPO</div><div class="full">Chief Product Officer</div><hr><p>User experience, lesson content and user interviews</p></div>
+    <div class="card"><div class="avatar"><img src="vy.jpg" alt=""></div><h3>Nguyễn Anh Tường Vy</h3><div class="abbr">CMO</div><div class="full">Chief Marketing Officer</div><hr><p>Customer acquisition, content, community and brand</p></div>
+    <div class="card"><div class="avatar"><img src="phat.jpg" alt=""></div><h3>Trần Tấn Phát</h3><div class="abbr">CFO</div><div class="full">Chief Financial Officer</div><hr><p>Finance, budgeting, metrics tracking and revenue</p></div>
+    <div class="card"><div class="avatar"><img src="hung.jpg" alt=""></div><h3>Phan Đức Hưng</h3><div class="abbr">COO</div><div class="full">Chief Operating Officer</div><hr><p>Operations, direct sales and customer care</p></div>
+  </div>
+  <footer>miacortex.com</footer>
+</div>
+</body>
+</html>
