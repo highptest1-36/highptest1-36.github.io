@@ -8,6 +8,7 @@ import Awards from "@/components/Awards";
 import Experience from "@/components/Experience";
 import Press from "@/components/Press";
 import Contact from "@/components/Contact";
+import VisitCounter from "@/components/VisitCounter";
 import { profile } from "@/data/profile";
 
 export default function Home() {
@@ -29,6 +30,7 @@ export default function Home() {
         <p>
           © {new Date().getFullYear()} {profile.displayName} · Last updated {profile.lastUpdated}
         </p>
+        <VisitCounter />
       </footer>
     </>
   );

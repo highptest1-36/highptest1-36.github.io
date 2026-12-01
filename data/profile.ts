@@ -18,7 +18,7 @@ export const profile = {
   // Set at build time by the deploy workflow (actions/configure-pages); fallback below.
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://highptest1-36.github.io",
   ogImage: "/media/profile/avatar.jpg",
-  lastUpdated: "November 2026",
+  lastUpdated: "December 2026",
 
   metaTitle: "AI Researcher · Computer Vision, UAVs & Autonomous Systems",
   metaDescription:

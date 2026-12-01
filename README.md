@@ -64,4 +64,4 @@ Việc cần làm một lần để được lập chỉ mục nhanh:
 ## Ghi chú
 
 - `repo_achievement/`, `image/`, `video/` là tư liệu gốc, **không** được đưa lên GitHub (xem `.gitignore`) vì chứa giấy tờ cá nhân (mã số sinh viên, email chấp nhận bài…).
-- Form liên hệ dùng EmailJS (public key, an toàn khi lộ). Nên giới hạn domain được phép trong dashboard EmailJS sau khi deploy.
+- Bộ đếm lượt truy cập ở chân trang dùng dịch vụ miễn phí [Abacus](https://abacus.jasoncameron.dev) (`components/VisitCounter.tsx`): mỗi phiên trình duyệt tính 1 lượt, không tính khi chạy ở máy (localhost). Xem số hiện tại: https://abacus.jasoncameron.dev/get/pf-7k2m9q/visits

@@ -1,20 +1,9 @@
 import { HiMail, HiDownload, HiLocationMarker } from "react-icons/hi";
-import { FaGithub, FaLinkedin, FaOrcid, FaResearchgate, FaFacebook, FaTiktok } from "react-icons/fa";
-import { SiGooglescholar } from "react-icons/si";
 import { profile } from "@/data/profile";
 import { press } from "@/data/press";
 import { asset } from "@/lib/asset";
 import { Rich } from "./ui";
-
-const ICONS: Record<string, React.ComponentType<{ className?: string }>> = {
-  "Google Scholar": SiGooglescholar,
-  ORCID: FaOrcid,
-  ResearchGate: FaResearchgate,
-  GitHub: FaGithub,
-  LinkedIn: FaLinkedin,
-  Facebook: FaFacebook,
-  TikTok: FaTiktok,
-};
+import { SOCIAL_ICONS as ICONS } from "./socialIcons";
 
 const featuredIn = press.filter((p) => p.featured);
 
