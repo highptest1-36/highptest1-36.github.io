@@ -150,6 +150,6 @@ export const gallery: GalleryItem[] = [
   { src: G + "zalo_2025_drone.jpg", caption: "Building our drone - Zalo AI Challenge 2025 (AeroEyes)" },
   { src: G + "vscc_2026.jpg", caption: "Team Quantum Apex Lab - Vietnam Supply Chain Challenge" },
   { src: G + "ceday_2023_b.jpg", caption: "Consolation Prize - UIT Car Racing 2023 (CE Day)" },
-  { src: G + "fptu20_thanhthuy.jpg", caption: "With Miss Vietnam 2022 Huỳnh Thị Thanh Thủy - FPT University's 20th anniversary" },
+  { src: G + "fptu20_thanhthuy.jpg", caption: "With Miss International 2024 Huỳnh Thị Thanh Thủy - Trường Sinh Group's 20th anniversary" },
   { src: G + "cinetour_2026.jpg", caption: "Cinetour - “Quỷ Nhập Tràng 2”" },
 ];

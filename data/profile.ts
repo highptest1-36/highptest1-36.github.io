@@ -22,7 +22,7 @@ export const profile = {
 
   metaTitle: "AI Researcher · Computer Vision, UAVs & Autonomous Systems",
   metaDescription:
-    "Cao-Phuc (Felix) Ha · Hà Cao Phúc - AI undergraduate researcher at FPT University HCMC working on efficient computer vision for UAVs, vision-based control for autonomous vehicles and explainable AI. 11 peer-reviewed papers incl. 2 Q1 journals; co-founder of MiaCortex; featured by VietNamNet, Tiền Phong and VOV2.",
+    "Cao-Phuc (Felix) Ha · Hà Cao Phúc - AI undergraduate researcher at FPT University HCMC working on efficient computer vision for UAVs, vision-based control for autonomous vehicles and explainable AI. 14 peer-reviewed papers incl. 2 Q1 journals; co-founder of MiaCortex; featured by VietNamNet, Tiền Phong and VOV2.",
   keywords: [
     "Cao-Phuc Ha",
     "Felix Ha",
@@ -51,7 +51,7 @@ export const profile = {
 
   // Short Vietnamese introduction (shown on the page, helps Vietnamese search).
   bioVi:
-    "Hà Cao Phúc (tên tiếng Anh: Felix) là sinh viên nghiên cứu ngành Trí tuệ nhân tạo tại Trường Đại học FPT TP. Hồ Chí Minh, hướng nghiên cứu thị giác máy tính cho UAV, xe tự hành và AI có thể giải thích. Phúc là tác giả/đồng tác giả 11 công bố khoa học quốc tế (2 bài tạp chí Q1), đạt nhiều giải thưởng AI và xe tự hành, và là đồng sáng lập startup giáo dục MiaCortex.",
+    "Hà Cao Phúc (tên tiếng Anh: Felix) là sinh viên nghiên cứu ngành Trí tuệ nhân tạo tại Trường Đại học FPT TP. Hồ Chí Minh, hướng nghiên cứu thị giác máy tính cho UAV, xe tự hành và AI có thể giải thích. Phúc là tác giả/đồng tác giả 14 công bố khoa học quốc tế (2 bài tạp chí Q1), đạt nhiều giải thưởng AI và xe tự hành, và là đồng sáng lập startup giáo dục MiaCortex.",
 
   // Search-engine ownership verification. Paste only the content="..." value.
   // Google Search Console → HTML tag;  Bing Webmaster Tools → HTML meta tag.
@@ -62,7 +62,7 @@ export const profile = {
 
   bio: [
     "I'm Cao-Phuc Ha, or simply **Felix**, an undergraduate researcher in **Artificial Intelligence at FPT University, Ho Chi Minh City**. My work focuses on **efficient, real-world AI for autonomous systems** - small-object detection from UAV imagery, vision-based control for self-driving vehicles, and explainable models for predictive maintenance - with an emphasis on models that run in real time on embedded hardware such as NVIDIA Jetson.",
-    "Under the guidance of **Dr. Phu-Nguyen Le**, I have co-authored **11 peer-reviewed papers** since 2025, including **two Q1 journal articles** (IEEE Access; Journal of King Saud University - Computer and Information Sciences) and a journal article in Computers, Materials & Continua.",
+    "Under the guidance of **Dr. Phu-Nguyen Le**, I have co-authored **14 peer-reviewed papers** since 2025, including **two Q1 journal articles** (IEEE Access; Journal of King Saud University - Computer and Information Sciences) and a journal article in Computers, Materials & Continua.",
     "Beyond research, I build and compete: I have placed in national autonomous-car and AI competitions and hackathons, and I co-founded **MiaCortex**, a Socratic AI tutor that teaches Vietnamese students to think through code rather than copy answers.",
     "My path has not been a straight line - I paused university for a year to work as a content creator before returning with a much clearer sense of purpose. That story has been featured by VietNamNet, Tiền Phong, VOV2, Một Thế Giới, Ngày Nay and Ybox.",
   ],
@@ -79,7 +79,7 @@ export const profile = {
   ],
 
   stats: [
-    { label: "Papers", value: "11" },
+    { label: "Papers", value: "14" },
     { label: "Q1 journals", value: "2" },
     { label: "Honors & awards", value: "16" },
     { label: "Startup", value: "1" },

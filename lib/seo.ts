@@ -86,7 +86,10 @@ export function buildJsonLd() {
         name: startup.name,
         url: miacortexUrl,
         slogan: startup.slogan,
-        founder: { "@id": personId },
+        founder: startup.team
+          .filter((m) => /founder/i.test(m.role))
+          .map((m) => (m.me ? { "@id": personId } : { "@type": "Person", name: m.name, jobTitle: m.role })),
+        member: startup.team.filter((m) => !/founder/i.test(m.role)).map((m) => ({ "@type": "Person", name: m.name, jobTitle: m.role })),
         sameAs: startup.links.map((l) => l.href),
       },
       ...articles,
@@ -118,6 +121,7 @@ export function buildLlmsTxt() {
   L.push("", "## Certificates", "");
   certificates.forEach((c) => L.push(`- ${c.title} - ${c.issuer} (${c.date})`));
   L.push("", `## Startup: ${startup.name}`, "", `${startup.role}. ${strip(startup.pitch)}`, "");
+  L.push(`Founding team: ${startup.team.map((m) => `${m.name} (${m.role})`).join("; ")}. Mentor: ${startup.mentor}.`, "");
   startup.links.forEach((l) => L.push(`- ${l.label}: ${l.href}`));
   L.push("", "## Press coverage", "");
   press.forEach((p) => L.push(`- [${p.title}](${p.url}) - ${p.outlet}, ${p.date}`));

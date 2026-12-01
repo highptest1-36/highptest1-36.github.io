@@ -25,7 +25,7 @@
   ul { margin: 2px 0 0; padding-left: 15px; }
   li { margin: 1px 0; }
   ol.pubs { list-style: none; padding: 0; margin: 0; }
-  ol.pubs li { display: grid; grid-template-columns: 28px 1fr; margin: 2px 0; break-inside: avoid; }
+  ol.pubs li { display: grid; grid-template-columns: 33px 1fr; margin: 2px 0; break-inside: avoid; }
   ol.pubs .n { color: #64748b; font-weight: 600; }
   .me { font-weight: 700; text-decoration: underline; text-underline-offset: 1.5px; }
   .ptitle { color: #0f172a; }
@@ -63,7 +63,7 @@
 <p class="summary">
   AI undergraduate researcher building <b>efficient, real-world AI for autonomous systems</b> - small-object detection from UAV imagery,
   vision-based control for self-driving vehicles and explainable models for predictive maintenance - with a focus on real-time
-  deployment on embedded hardware (NVIDIA Jetson). Author of <b>11 peer-reviewed papers</b> (2025-2026), including <b>two Q1 journal articles</b>,
+  deployment on embedded hardware (NVIDIA Jetson). Author of <b>14 peer-reviewed papers</b> (2025-2027), including <b>two Q1 journal articles</b>,
   placed in national autonomous-car and AI competitions, and co-founder of the AI-education startup <b>MiaCortex</b>.
 </p>
 
@@ -75,7 +75,7 @@
   </ul>
 </div>
 
-<h2>Publications <span class="muted" style="font-size:8.5pt;text-transform:none;letter-spacing:0">- 11 peer-reviewed (3 journal, 8 conference)</span></h2>
+<h2>Publications <span class="muted" style="font-size:8.5pt;text-transform:none;letter-spacing:0">- 14 peer-reviewed (3 journal, 11 conference)</span></h2>
 <h3>Journal articles</h3>
 <ol class="pubs">
   <li><span class="n">[J3]</span><span><span class="me">C.-P. Ha</span>, P.-N. Le, “<span class="ptitle">Sample-Efficient Bayesian Optimization of Boundary-Layer Sliding Mode Control for Real-Time Vision-Based Lane Keeping</span>,” <span class="venue">Computers, Materials &amp; Continua</span>, 2026. <span class="tag q2">Q2 · IF 2.4</span><span class="tag acc">Accepted</span></span></li>
@@ -84,6 +84,9 @@
 </ol>
 <h3>Conference papers</h3>
 <ol class="pubs">
+  <li><span class="n">[C11]</span><span><span class="me">C.-P. Ha</span>, P.-N. Le, “<span class="ptitle">Budget-Aware Window Scheduling for Sustained UAV Detection on Jetson Orin Nano</span>,” <span class="venue">TAIMMA 2027</span>, Springer CCIS, Kyoto, Japan. <span class="tag acc">Accepted</span></span></li>
+  <li><span class="n">[C10]</span><span>H.-M. Le, <span class="me">C.-P. Ha</span>, P.-N. Le, “<span class="ptitle">Crowd-Gated Aerial Tourist Congestion and Loitering Assessment via High-Resolution Sliced Inference</span>,” <span class="venue">TAIMMA 2027</span>, Springer CCIS, Kyoto, Japan. <span class="tag acc">Accepted</span></span></li>
+  <li><span class="n">[C9]</span><span>V. M. A. Nguyen, <span class="me">C.-P. Ha</span>, P.-N. Le, “<span class="ptitle">Geopolitical-News Salience and Equity Volatility under Estimated Stress Regimes: Double Machine Learning Evidence from ASEAN Markets</span>,” <span class="venue">TAIMMA 2027</span>, Springer CCIS, Kyoto, Japan. <span class="tag acc">Accepted</span></span></li>
   <li><span class="n">[C8]</span><span><span class="me">C.-P. Ha</span> et al., “<span class="ptitle">TNRD: A Field-Collected Rice Leaf Disease Dataset from Tay Ninh with SAM-Guided Background Suppression and Explainable Classification</span>,” <span class="venue">EAI FISAT 2026</span>. <span class="tag acc">Accepted</span></span></li>
   <li><span class="n">[C7]</span><span><span class="me">C.-P. Ha</span> (co-author), “<span class="ptitle">Transfer Learning for Durian Leaf Condition Classification: Accuracy-Efficiency Benchmarking and Qualitative Attribution Analysis</span>,” <span class="venue">EAI FISAT 2026</span>. <span class="tag acc">Accepted</span></span></li>
   <li><span class="n">[C6]</span><span><span class="me">C.-P. Ha</span> (co-author), “<span class="ptitle">Double Machine Learning for Regime-Dependent Geopolitical Risk Monitoring in ASEAN Equity Markets</span>,” <span class="venue">EAI FISAT 2026</span>. <span class="tag acc">Accepted</span></span></li>
@@ -98,7 +101,7 @@
 <div class="entry">
   <div class="row"><div><span class="title">Undergraduate Researcher</span> - <span class="org">FPT University (advisor: Dr. Phu-Nguyen Le)</span></div><div class="when">2025 - Present</div></div>
   <ul>
-    <li><b>UAV perception:</b> small-object detection for drone imagery - YOLOv11n with BiFPN, C3Ghost, CBAM and MPDIoU [C2]; literature review and experiments on UAV datasets (VisDrone) and edge devices for VN-YOLO, real-time on Jetson Orin Nano [J1].</li>
+    <li><b>UAV perception:</b> small-object detection for drone imagery - YOLOv11n with BiFPN, C3Ghost, CBAM and MPDIoU [C2]; literature review and experiments on UAV datasets (VisDrone) and edge devices for VN-YOLO, real-time on Jetson Orin Nano [J1]; budget-aware window scheduling for sustained on-board UAV detection [C11] and sliced inference for aerial crowd analytics [C10].</li>
     <li><b>Autonomous driving:</b> lane-keeping controller combining Hough-transform perception with boundary-layer sliding mode control, validated in Unity simulation and on physical cars; sample-efficient Bayesian optimisation of controller gains [C1, J3].</li>
     <li><b>Explainable predictive maintenance:</b> physics-informed transformer tuned with TLBO and an envelope-enhanced BiLSTM with LLM-generated reasoning for bearing-fault diagnosis and RUL prediction [C3, C4]; leakage-aware evaluation audit [C5].</li>
     <li><b>AI for agriculture:</b> built TNRD, a field-collected rice-leaf disease dataset from Tay Ninh with SAM-guided background suppression [C8]; crop-disease recognition from Sentinel-2 imagery [J2].</li>

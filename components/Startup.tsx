@@ -130,6 +130,27 @@ export default function Startup() {
             </ul>
           </div>
         </div>
+
+        {s.team.length > 0 && (
+          <div className="border-t border-line p-6">
+            <h4 className="text-xs font-semibold uppercase tracking-[0.18em] text-ink-3">
+              Founding team <span className="font-normal normal-case tracking-normal">· {s.team.length} members</span>
+            </h4>
+            <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {s.team.map((m) => (
+                <li
+                  key={m.name}
+                  className={`rounded-lg border px-4 py-3 ${m.me ? "border-accent/50 bg-accent/5" : "border-line bg-surface-2/60"}`}
+                >
+                  <p className="text-[14.5px] font-semibold text-ink">{m.name}</p>
+                  <p className="text-[12px] font-semibold uppercase tracking-wide text-accent">{m.role}</p>
+                  <p className="mt-1 text-[13px] leading-5 text-ink-3">{m.focus}</p>
+                </li>
+              ))}
+            </ul>
+            {s.mentor && <p className="mt-3 text-[13px] text-ink-3">Mentor: {s.mentor}</p>}
+          </div>
+        )}
       </div>
       <Lightbox items={items} index={idx} onClose={() => setIdx(null)} onIndex={setIdx} />
     </Section>

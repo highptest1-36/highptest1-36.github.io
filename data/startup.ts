@@ -1,5 +1,16 @@
 // MiaCortex - student startup (FPT University EXE201). Figures are public-safe and dated.
 export const startup = {
+  // Founding team (public on miacortex.com/team). `me` marks the site owner.
+  team: [
+    { name: "Nguyễn Vũ Minh Ánh", role: "Founder & CEO", focus: "Founded MiaCortex; product vision and the Socratic teaching method" },
+    { name: "Hà Cao Phúc", role: "Co-Founder · Project Lead · AI & Cloud", focus: "Project coordination and roadmap, the AI tutor and server infrastructure", me: true },
+    { name: "Lê Hoàng Minh", role: "CTO", focus: "Product engineering and technical quality, website and SEO" },
+    { name: "Lê Ngọc Thương", role: "CPO", focus: "User experience, lesson content and user interviews" },
+    { name: "Nguyễn Anh Tường Vy", role: "CMO", focus: "Customer acquisition, content, community and brand" },
+    { name: "Trần Tấn Phát", role: "CFO", focus: "Finance, budgeting, metrics and revenue" },
+    { name: "Phan Đức Hưng", role: "COO", focus: "Operations, direct sales and customer care" },
+  ] as { name: string; role: string; focus: string; me?: boolean }[],
+  mentor: "Dr. Phan Thị Diệu Hà, FPT University",
   name: "MiaCortex",
   slogan: "Ask the right question. Find your own answer.",
   role: "Co-Founder · Project Lead (AI & Cloud)",
