@@ -2,6 +2,7 @@ import type { NewsItem } from "./types";
 
 // Newest first. Use **bold** for emphasis.
 export const news: NewsItem[] = [
+  { date: "Dec 2026", text: "First-author paper **VTOI** - a transparent vibration health index for leakage-aware bearing prognostics - accepted in **IEEE Access (Q1)**.", highlight: true },
   { date: "Dec 2026", text: "Three papers accepted at **TAIMMA 2027** (Springer CCIS; Kyoto, Japan), including first-author work on **budget-aware window scheduling for sustained UAV detection on Jetson Orin Nano**.", highlight: true },
   { date: "Nov 2026", text: "Paper on **Bayesian-optimised sliding mode control for vision-based lane keeping** accepted in **Computers, Materials & Continua** (first author).", highlight: true },
   { date: "Nov 2026", text: "Presented at **SIMC 2026** (HUB, Ho Chi Minh City) and **EIDT 2026** (PTIT, Hanoi) - two Springer LNEE papers on explainable bearing-fault diagnosis." },

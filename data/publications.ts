@@ -45,6 +45,18 @@ export const publications: Publication[] = [
     topics: ["Causal ML", "Finance"],
   },
   {
+    title: "VTOI: Controlled Attribution of a Transparent Vibration Health Index in Leakage-Aware Bearing Prognostics",
+    authors: ["Cao-Phuc Ha", "Phu-Nguyen Le"],
+    venue: "IEEE Access",
+    venueShort: "IEEE Access",
+    type: "journal",
+    year: 2026,
+    status: "Accepted",
+    rank: "Q1",
+    publisher: "IEEE",
+    topics: ["Bearing prognostics", "Health indicator", "RUL"],
+  },
+  {
     title: "Sample-Efficient Bayesian Optimization of Boundary-Layer Sliding Mode Control for Real-Time Vision-Based Lane Keeping",
     authors: ["Cao-Phuc Ha", "Phu-Nguyen Le"],
     venue: "Computers, Materials & Continua",

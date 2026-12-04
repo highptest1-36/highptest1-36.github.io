@@ -61,10 +61,10 @@ export const projects: Project[] = [
   {
     title: "Explainable Predictive Maintenance",
     period: "2026",
-    tag: "EIDT · SIMC · ATC 2026",
+    tag: "IEEE Access (Q1) · EIDT · SIMC · ATC 2026",
     summary:
-      "Explainable models for bearing-fault diagnosis and remaining-useful-life prediction in digital-twin settings - a physics-informed transformer tuned with TLBO, an envelope-enhanced BiLSTM with LLM-generated reasoning, and a leakage-aware audit of how such results are evaluated.",
-    tech: ["Transformers", "BiLSTM", "LLM reasoning", "Signal processing", "XAI"],
+      "Explainable models for bearing-fault diagnosis and remaining-useful-life prediction in digital-twin settings - a physics-informed transformer tuned with TLBO, an envelope-enhanced BiLSTM with LLM-generated reasoning, a leakage-aware audit of how such results are evaluated, and VTOI - a transparent vibration health index whose real contribution to RUL prediction is tested with a ten-arm control battery.",
+    tech: ["Transformers", "BiLSTM", "LLM reasoning", "Signal processing", "Health indicators", "XAI"],
     image: "",
   },
   {

@@ -20,7 +20,7 @@ export const experience: TimelineItem[] = [
     detail: [
       "Real-time small-object detection for UAVs (IEEE Access, RTIS 2025).",
       "Vision-based lane keeping with sliding mode control (EIDT 2025, CMC).",
-      "Explainable AI for bearing-fault diagnosis and predictive maintenance (EIDT, SIMC, ATC 2026).",
+      "Explainable AI for bearing-fault diagnosis and prognostics (IEEE Access; EIDT, SIMC, ATC 2026).",
     ],
   },
   {
