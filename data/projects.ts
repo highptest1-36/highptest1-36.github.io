@@ -14,6 +14,7 @@ export const projects: Project[] = [
       "Earlier variant: YOLOv11n + BiFPN, C3Ghost, CBAM and MPDIoU (RTIS 2025).",
       "SP-GhostYOLO (TAIMMA 2027): 1.82 M parameters, +4.0 mAP50 over YOLO11n on VisDrone, 134 FPS network inference on Jetson Orin Nano Super with TensorRT.",
       "Online test-time adaptation of a daytime detector to night-time UAV video (CMC): AP50 53.3 → 58.7 on UAVDT night, tiny vehicles 4.0 → 15.3.",
+      "RAVEN (TAIMMA 2027): calibrated adaptive tile selection - 63% fewer tiles than full slicing, higher AP and median latency 122 → 75 ms on VisDrone.",
       "Safe 3D UAV navigation with deep RL and a delay-aware action shield (TAIMMA 2027).",
       "Applied in the Zalo AI Challenge 2025 AeroEyes drone track (custom hexacopter + Jetson).",
     ],

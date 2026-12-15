@@ -33,6 +33,18 @@ export const publications: Publication[] = [
     topics: ["UAV", "Tiny-object detection", "Edge AI"],
   },
   {
+    title: "Calibrated Adaptive Tile Selection for Small-Object Detection in UAV Images",
+    authors: ["Cao-Phuc Ha", "Vu Minh Anh Nguyen", "Phu-Nguyen Le", "Hoai-Nhan Nguyen"],
+    venue: "1st International Conference on Transformative Applied Informatics and Mixed-Methods Analytics (TAIMMA 2027)",
+    venueShort: "TAIMMA 2027",
+    type: "conference",
+    year: 2027,
+    status: "Accepted",
+    publisher: "Springer CCIS",
+    location: "Kyoto, Japan",
+    topics: ["UAV", "Small-object detection", "Efficient inference"],
+  },
+  {
     title: "Empirical Evaluation of Budget-Aware Selective Layer Adaptation for Convolutional Vision Models on Commodity Processors",
     authors: ["Dang Duy Khang Le", "Cao-Phuc Ha", "Phu-Nguyen Le", "Hoai-Nhan Nguyen"],
     venue: "1st International Conference on Transformative Applied Informatics and Mixed-Methods Analytics (TAIMMA 2027)",
