@@ -34,7 +34,7 @@ export const publications: Publication[] = [
   },
   {
     title: "Empirical Evaluation of Budget-Aware Selective Layer Adaptation for Convolutional Vision Models on Commodity Processors",
-    authors: ["Khang Le Dang Duy", "Cao-Phuc Ha", "Phu-Nguyen Le", "Hoai-Nhan Nguyen"],
+    authors: ["Dang Duy Khang Le", "Cao-Phuc Ha", "Phu-Nguyen Le", "Hoai-Nhan Nguyen"],
     venue: "1st International Conference on Transformative Applied Informatics and Mixed-Methods Analytics (TAIMMA 2027)",
     venueShort: "TAIMMA 2027",
     type: "conference",
@@ -46,7 +46,7 @@ export const publications: Publication[] = [
   },
   {
     title: "Probability Calibration of Customer Churn Classifiers Under Limited Validation Samples: A Repeated-Sampling Study",
-    authors: ["Dang-Lan Thao", "Cao-Phuc Ha", "Vu Minh Anh Nguyen", "Phu-Nguyen Le"],
+    authors: ["Lan-Thao Dang", "Cao-Phuc Ha", "Vu Minh Anh Nguyen", "Phu-Nguyen Le"],
     venue: "1st International Conference on Transformative Applied Informatics and Mixed-Methods Analytics (TAIMMA 2027)",
     venueShort: "TAIMMA 2027",
     type: "conference",
@@ -94,7 +94,7 @@ export const publications: Publication[] = [
   },
   {
     title: "Online Adaptation of a Daytime Vehicle Detector to Nighttime UAV Videos Using Tracking and Source Anchoring",
-    authors: ["Cao-Phuc Ha", "Khang Le Dang Duy", "Hoang-Minh Le", "Lan-Thao Dang", "Phu-Nguyen Le"],
+    authors: ["Cao-Phuc Ha", "Dang Duy Khang Le", "Hoang-Minh Le", "Lan-Thao Dang", "Phu-Nguyen Le"],
     venue: "Computers, Materials & Continua",
     venueShort: "CMC",
     type: "journal",
@@ -106,7 +106,7 @@ export const publications: Publication[] = [
   },
   {
     title: "Reliability-Aware Skeleton-Inertial Fusion for Robust Human Action Recognition under Missing and Degraded Modalities",
-    authors: ["Cao-Phuc Ha", "Anh Nguyen Vu Minh", "Khang Le Duy Dang", "Phong Ho Huynh", "Phu-Nguyen Le"],
+    authors: ["Cao-Phuc Ha", "Vu Minh Anh Nguyen", "Dang Duy Khang Le", "Phong Ho Huynh", "Phu-Nguyen Le"],
     venue: "Intelligent Automation & Soft Computing",
     venueShort: "IASC",
     type: "journal",
