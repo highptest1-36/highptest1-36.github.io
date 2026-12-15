@@ -18,9 +18,10 @@ export const experience: TimelineItem[] = [
     title: "Undergraduate Researcher",
     org: "Advised by Dr. Phu-Nguyen Le",
     detail: [
-      "Real-time small-object detection for UAVs (IEEE Access, RTIS 2025).",
+      "Real-time UAV perception and navigation: small-object detection, night-time adaptation and safe deep-RL flight (IEEE Access, CMC, RTIS 2025, TAIMMA 2027).",
       "Vision-based lane keeping with sliding mode control (EIDT 2025, CMC).",
       "Explainable AI for bearing-fault diagnosis and prognostics (IEEE Access; EIDT, SIMC, ATC 2026).",
+      "Robust multimodal human action recognition under missing sensors (IASC).",
     ],
   },
   {

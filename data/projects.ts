@@ -6,12 +6,15 @@ export const projects: Project[] = [
   {
     title: "Real-Time Small-Object Detection for UAVs",
     period: "2025 - 2026",
-    tag: "IEEE Access (Q1) · RTIS 2025",
+    tag: "IEEE Access (Q1) · CMC · RTIS 2025 · TAIMMA 2027",
     summary:
       "Drone imagery is dominated by tiny, densely packed objects that standard detectors miss. VN-YOLO preserves fine detail and recalibrates multi-scale features so small objects survive the network, while staying light enough to run in real time on a Jetson Orin Nano.",
     highlights: [
       "Evaluated on VisDrone; runs in real time on a Jetson Orin Nano.",
       "Earlier variant: YOLOv11n + BiFPN, C3Ghost, CBAM and MPDIoU (RTIS 2025).",
+      "SP-GhostYOLO (TAIMMA 2027): 1.82 M parameters, +4.0 mAP50 over YOLO11n on VisDrone, 134 FPS network inference on Jetson Orin Nano Super with TensorRT.",
+      "Online test-time adaptation of a daytime detector to night-time UAV video (CMC): AP50 53.3 → 58.7 on UAVDT night, tiny vehicles 4.0 → 15.3.",
+      "Safe 3D UAV navigation with deep RL and a delay-aware action shield (TAIMMA 2027).",
       "Applied in the Zalo AI Challenge 2025 AeroEyes drone track (custom hexacopter + Jetson).",
     ],
     tech: ["PyTorch", "YOLOv11", "BiFPN", "CBAM", "VisDrone", "Jetson Orin Nano", "TensorRT"],
